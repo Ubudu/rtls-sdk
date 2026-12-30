@@ -57,7 +57,7 @@ function macOf(position: unknown): string {
  * @example
  * ```typescript
  * const publisher = new RtlsWebSocketPublisher({ apiKey, namespace, mapUuid });
- * const result = await publisher.sendPosition({ macAddress: 'aabbccddeeff', latitude: 48.85, longitude: 2.35 });
+ * const result = await publisher.sendPosition({ macAddress: 'aabbccddeeff', latitude: 0.001, longitude: 0.002 });
  * ```
  */
 export class RtlsWebSocketPublisher extends BaseWebSocketConnection<PublisherEventMap> {

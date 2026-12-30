@@ -44,6 +44,11 @@ downloads anything.
   stale or hand-edited schema fails; the file is generated, not committed).
 - `npm run spec:update` replaces it with the live spec and rewrites the lock file (a deliberate maintainer
   step, reviewed like code); then run `npm run generate && npm run spec:check`.
+- The examples and descriptions of the spec become the comments of `dist/index.d.ts`, so they are published. Every
+  example is an invented value: `npm run test:contract` checks the spec, `src/` and `README.md`, and
+  `npm run test:pack` every packed file (rules in `scripts/lib/invented.mjs`; a finding names the place and the rule).
+  The vendored copy of the API 3.4.0 spec has its own examples and texts; addresses, fields and types are those of
+  the API.
 - `npm run spec:drift` reports differences between the vendored and the live spec; it is informational.
 
 ## 3. One-time setup

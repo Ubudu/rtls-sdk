@@ -123,7 +123,7 @@ There is no per-item delete route: a hard delete goes through `bulk` with explic
 
 <!-- snippet: prelude=client -->
 ```ts
-const result = await client.notifications.bulk({ ids: ['65f0c0ffee0000000000abcd'], action: 'delete' });
+const result = await client.notifications.bulk({ ids: ['0123456789abcdef01234567'], action: 'delete' });
 console.log(result.affected);
 ```
 

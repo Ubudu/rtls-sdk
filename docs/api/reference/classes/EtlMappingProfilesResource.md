@@ -103,7 +103,7 @@ when the profile is absent or not visible to the caller
 #### Example
 
 ```typescript
-const profile = await client.etl.mappingProfiles.get('64b0c0ffee0000000000abcd');
+const profile = await client.etl.mappingProfiles.get('0123456789abcdef01234567');
 ```
 
 ***
@@ -198,7 +198,7 @@ status 0 for an empty id, an empty `name` or an unreadable `updated_at`
 ```typescript
 import { ConflictError } from 'ubudu-rtls-sdk';
 
-const profile = await client.etl.mappingProfiles.get('64b0c0ffee0000000000abcd');
+const profile = await client.etl.mappingProfiles.get('0123456789abcdef01234567');
 try {
   await client.etl.mappingProfiles.update(profile._id, {
     description: 'Nightly badge import',
@@ -244,5 +244,5 @@ status 0 for an empty id (nothing is sent)
 #### Example
 
 ```typescript
-await client.etl.mappingProfiles.delete('64b0c0ffee0000000000abcd');
+await client.etl.mappingProfiles.delete('0123456789abcdef01234567');
 ```

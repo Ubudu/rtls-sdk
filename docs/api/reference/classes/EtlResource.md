@@ -117,7 +117,7 @@ when one profile is absent or not visible (nothing is imported)
 ```typescript
 const result = await client.etl.upload(
   { data: 'MAC,Name\n025d4b000001,Forklift 1\n', filename: 'badges.csv' },
-  '64b0c0ffee0000000000abcd',
+  '0123456789abcdef01234567',
   { dryRun: true }
 );
 const failed = result.results.processedProfiles.filter((p) => p.errors.length > 0);

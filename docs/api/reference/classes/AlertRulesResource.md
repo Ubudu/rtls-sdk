@@ -193,7 +193,7 @@ when no namespace is given or set (nothing is sent)
 #### Example
 
 ```typescript
-await client.alertRules.removeRule('4c60fcf9-54f0-4d8a-bf8e-6e5f82b5c939');
+await client.alertRules.removeRule('00000000-0000-4000-8000-000000000001');
 ```
 
 ***
@@ -237,5 +237,5 @@ when no namespace is given or set (nothing is sent)
 #### Example
 
 ```typescript
-await client.alertRules.setRuleEnabled('4c60fcf9-54f0-4d8a-bf8e-6e5f82b5c939', false);
+await client.alertRules.setRuleEnabled('00000000-0000-4000-8000-000000000001', false);
 ```

@@ -122,8 +122,8 @@ assets: 200
 cached positions: 200
 newest 20 positions:
   name | type | zone | age | lat, lon
-  Forklift 12 | vehicle | Loading bay | 4s | 48.85000, 2.35000
-  Pallet 381 | pallet | outside all zones | 2m 10s | 48.85010, 2.35020
+  Forklift 12 | vehicle | Loading bay | 4s | 0.00100, 0.00200
+  Pallet 381 | pallet | outside all zones | 2m 10s | 0.00150, 0.00250
   …
 assets per zone (cache):
   Loading bay: 41

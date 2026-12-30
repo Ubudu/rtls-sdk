@@ -13,7 +13,7 @@ was handed to the socket. For acknowledged delivery use `client.positions.publis
 
 ```typescript
 const publisher = new RtlsWebSocketPublisher({ apiKey, namespace, mapUuid });
-const result = await publisher.sendPosition({ macAddress: 'aabbccddeeff', latitude: 48.85, longitude: 2.35 });
+const result = await publisher.sendPosition({ macAddress: 'aabbccddeeff', latitude: 0.001, longitude: 0.002 });
 ```
 
 ## Extends

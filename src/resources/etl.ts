@@ -230,7 +230,7 @@ export class EtlMappingProfilesResource extends ResourceBase {
    * @throws {NotFoundError} when the profile is absent or not visible to the caller
    * @example
    * ```typescript
-   * const profile = await client.etl.mappingProfiles.get('64b0c0ffee0000000000abcd');
+   * const profile = await client.etl.mappingProfiles.get('0123456789abcdef01234567');
    * ```
    */
   async get(id: string, options?: CallContext & RequestOptions): Promise<EtlMappingProfile> {
@@ -301,7 +301,7 @@ export class EtlMappingProfilesResource extends ResourceBase {
    * ```typescript
    * import { ConflictError } from 'ubudu-rtls-sdk';
    *
-   * const profile = await client.etl.mappingProfiles.get('64b0c0ffee0000000000abcd');
+   * const profile = await client.etl.mappingProfiles.get('0123456789abcdef01234567');
    * try {
    *   await client.etl.mappingProfiles.update(profile._id, {
    *     description: 'Nightly badge import',
@@ -346,7 +346,7 @@ export class EtlMappingProfilesResource extends ResourceBase {
    * @throws {AuthorizationError} 403 when the caller did not create the profile
    * @example
    * ```typescript
-   * await client.etl.mappingProfiles.delete('64b0c0ffee0000000000abcd');
+   * await client.etl.mappingProfiles.delete('0123456789abcdef01234567');
    * ```
    */
   async delete(id: string, options?: CallContext & RequestOptions): Promise<void> {
@@ -511,7 +511,7 @@ export class EtlResource extends ResourceBase {
    * ```typescript
    * const result = await client.etl.upload(
    *   { data: 'MAC,Name\n025d4b000001,Forklift 1\n', filename: 'badges.csv' },
-   *   '64b0c0ffee0000000000abcd',
+   *   '0123456789abcdef01234567',
    *   { dryRun: true }
    * );
    * const failed = result.results.processedProfiles.filter((p) => p.errors.length > 0);

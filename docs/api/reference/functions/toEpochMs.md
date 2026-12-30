@@ -30,7 +30,7 @@ status 0 for an invalid `Date`, a non-finite number or an unparsable string
 ```typescript
 import { toEpochMs } from 'ubudu-rtls-sdk';
 
-toEpochMs(new Date('2024-06-21T15:16:50Z')); // 1718983010000
-toEpochMs('1718983010000');                   // 1718983010000
-toEpochMs('2024-06-21T15:16:50Z');            // 1718983010000
+toEpochMs(new Date('2026-01-15T09:00:00Z')); // 1768467600000
+toEpochMs('1768467600000');                   // 1768467600000
+toEpochMs('2026-01-15T09:00:00Z');            // 1768467600000
 ```

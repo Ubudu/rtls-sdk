@@ -1026,9 +1026,9 @@ Reserved for `X-Total-Count` / `X-Last-Positions-Source` missing from live respo
 - **Operation:** the 39 `Notifications` operations
 - **Kind:** spec
 - **Observed:** 10 operations lack a `requestBody`; 9 responses are untyped; 8 object fields have no properties
-  (`zone`, `asset`, `mission`, `params`, …); 4 response objects carry stray keys (bulk 400, send 429,
-  connections 400, tenant-config PUT 200); 401, 404, 413 and 500 responses are missing; the bulk description is
-  stale; the stream response is typed as `string`.
+  (`zone`, `asset`, `mission`, `params`, …); 4 response objects carried stray keys (bulk 400, send 429,
+  connections 400, tenant-config PUT 200; not in the vendored copy any more); 401, 404, 413 and 500 responses are
+  missing; the bulk description is stale; the stream response is typed as `string`.
 - **Expected:** every operation documents its body, its responses and their schemas.
 - **Impact:** misleads — generated clients cannot call most write operations with a typed body.
 - **Reproduction:** read `spec/rtls-api.swagger.json` (vendored) under the `Notifications` tag.

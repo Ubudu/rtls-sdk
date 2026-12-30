@@ -228,7 +228,7 @@ position. `bulkDeclare()` sets it for up to 500 assets, identified by `mac_addre
 
 <!-- snippet: prelude=client -->
 ```ts
-const gate = { lat: 48.8566, lng: 2.3522, level: 0, source: 'rfid', declared_via: 'rtls-api' } as const;
+const gate = { lat: 0.001, lng: 0.002, level: 0, source: 'rfid', declared_via: 'rtls-api' } as const;
 const result = await client.declaredLocations.bulkDeclare({
   assets: [{ external_id: 'pallet-42' }, { mac_address: '02:5D:4B:00:00:01' }],
   shared_location: gate,

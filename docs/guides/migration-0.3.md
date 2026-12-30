@@ -717,7 +717,7 @@ Before:
 
 <!-- snippet: skip -->
 ```ts
-const res = await client.spatial.nearestZones({ lat: 48.8, lon: 2.3 });
+const res = await client.spatial.nearestZones({ lat: 0.001, lon: 0.002 });
 console.log(res.zones[0].name);
 ```
 
@@ -725,7 +725,7 @@ After:
 
 <!-- snippet: prelude=client -->
 ```ts
-const res = await client.spatial.nearestZones({ lat: 48.8, lon: 2.3 });
+const res = await client.spatial.nearestZones({ lat: 0.001, lon: 0.002 });
 console.log(res.zones[0]?.properties.name);
 ```
 
@@ -748,8 +748,8 @@ After:
 ```ts
 const pois = await client.venues.listPois();
 const result = await client.spatial.analyzeCustomPois({
-  lat: 48.8,
-  lon: 2.3,
+  lat: 0.001,
+  lon: 0.002,
   customPois: pois.features,
   operation: 'nearest',
 });
@@ -826,8 +826,8 @@ After:
 <!-- snippet: prelude=client -->
 ```ts
 const floor2 = client.withContext({ level: 2 });
-await floor2.spatial.zonesContainingPoint({ lat: 48.8, lon: 2.3 }); // level=2
-await floor2.spatial.zonesContainingPoint({ lat: 48.8, lon: 2.3, level: null }); // every level
+await floor2.spatial.zonesContainingPoint({ lat: 0.001, lon: 0.002 }); // level=2
+await floor2.spatial.zonesContainingPoint({ lat: 0.001, lon: 0.002, level: null }); // every level
 ```
 
 Why: the default context applies to every call that takes a level.
@@ -934,7 +934,7 @@ After:
 
 <!-- snippet: prelude=client -->
 ```ts
-await client.spatial.nearestZones({ lat: 48.8, lon: 2.3, timeoutMs: 5_000 });
+await client.spatial.nearestZones({ lat: 0.001, lon: 0.002, timeoutMs: 5_000 });
 ```
 
 Why: one options object per call.
@@ -976,7 +976,7 @@ const c: MultiStopRequest = { nodeIds: ['a', 'b', 'c'], algorithm: 'optimal' };
 After:
 
 ```ts
-const a: ShortestPathRequest = { start: 'a', end: { lat: 48.1, lon: 2.3, level: 0 }, walkingSpeed: 1.2 };
+const a: ShortestPathRequest = { start: 'a', end: { lat: 0.001, lon: 0.002, level: 0 }, walkingSpeed: 1.2 };
 const b: AccessiblePathRequest = { start: 'a', end: 'b', returnToStart: true };
 const c: MultiStopRequest = { start: 'a', stops: ['b', 'c'], algorithm: 'twoOpt', optimizeOrder: true };
 console.log(a, b, c);
@@ -1920,7 +1920,7 @@ Before:
 
 <!-- snippet: skip -->
 ```ts
-await publisher.sendPosition({ macAddress: '02:5D:4B:00:00:01', latitude: 48.85, longitude: 2.35 });
+await publisher.sendPosition({ macAddress: '02:5D:4B:00:00:01', latitude: 0.001, longitude: 0.002 });
 ```
 
 After:
@@ -1929,8 +1929,8 @@ After:
 ```ts
 await publisher.sendPosition({
   macAddress: '02:5D:4B:00:00:01',
-  latitude: 48.85,
-  longitude: 2.35,
+  latitude: 0.001,
+  longitude: 0.002,
   name: '02:5D:4B:00:00:01',
   model: 'GenericTag',
   color: '#0088FF',

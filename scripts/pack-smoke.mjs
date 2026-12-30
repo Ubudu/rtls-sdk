@@ -15,6 +15,8 @@
 //      The consumer folder sits inside the repository, so Node's upward lookup would also find the
 //      repository's node_modules; `dist-imports` therefore checks statically that every bare specifier of
 //      the built files is a Node builtin, a dependency or a peer dependency.               → `dist-imports`
+//      Every packed file, the sources inside the source maps too, is searched for examples that are not
+//      invented (scripts/lib/invented.mjs)                                            → `invented-examples`
 //   3. scripts/pack-smoke/esm.mjs and cjs.cjs: client with a fake fetch, `await client.health()`, sorted
 //      export keys                                                        → `esm`, `cjs`, `export-keys`
 //   4. scripts/pack-smoke/ws-no-global.{mjs,cjs}: subscriber against a loopback `ws` server without a global
@@ -53,6 +55,7 @@ import { homedir } from 'node:os';
 import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { UsageError, parseArgs } from './lib/cli.mjs';
+import { textFindings } from './lib/invented.mjs';
 import { PHASES } from './lib/ownership.mjs';
 
 export const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -293,6 +296,30 @@ export function checkDistImports(texts, pkg) {
         id: 'dist-imports',
         outcome: 'pass',
         detail: used.size ? `bare imports: ${[...used].sort().join(', ')}` : 'no bare imports',
+      };
+}
+
+/**
+ * Step 2 complement: every example in the packed files is an invented one. Names places and rules, never a value.
+ *
+ * @param {Record<string, string>} texts  file name → contents
+ * @returns {CheckResult}
+ */
+export function checkInventedExamples(texts) {
+  const found = Object.entries(texts).flatMap(([file, text]) => textFindings(text, file));
+  return found.length
+    ? {
+        id: 'invented-examples',
+        outcome: 'fail',
+        detail: `${found.length} place(s): ${found
+          .slice(0, 5)
+          .map((f) => `${f.where} (${f.rule})`)
+          .join('; ')}`,
+      }
+    : {
+        id: 'invented-examples',
+        outcome: 'pass',
+        detail: `${Object.keys(texts).length} files hold invented examples only`,
       };
 }
 
@@ -795,6 +822,13 @@ export async function runChecks({ log = (line) => console.log(line), strict = fa
         'dist/index.cjs': readFileSync(join(pkgDir, 'dist', 'index.cjs'), 'utf8'),
       },
       packedPkg
+    )
+  );
+  results.push(
+    checkInventedExamples(
+      Object.fromEntries(
+        info.files.map((f) => [f.path, readFileSync(join(pkgDir, f.path), 'utf8')])
+      )
     )
   );
 

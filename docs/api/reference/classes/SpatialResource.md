@@ -16,7 +16,7 @@ even with a client default; any integer is sent, `0` included. A non-integer thr
 
 ```typescript
 const zones = await client.zones.list({ venueId: 1 });
-const res = await client.spatial.analyzeCustomZones({ lat: 48.85, lon: 2.35, customZones: zones.features });
+const res = await client.spatial.analyzeCustomZones({ lat: 0.001, lon: 0.002, customZones: zones.features });
 console.log(res.containing_zones.map((z) => z.properties.name));
 ```
 
@@ -66,7 +66,7 @@ no namespace, or a non-integer `level`
 ##### Example
 
 ```typescript
-const res = await client.spatial.zonesContainingPoint({ lat: 48.85, lon: 2.35, level: null });
+const res = await client.spatial.zonesContainingPoint({ lat: 0.001, lon: 0.002, level: null });
 res.containing_zones.forEach((z) => console.log(z.properties.name, z.level));
 ```
 
@@ -255,8 +255,8 @@ status 0 for an out-of-range point (nothing sent)
 ```typescript
 const zones = await client.zones.list({ venueId: 1 });
 const res = await client.spatial.zoneDistances({
-  lat: 48.85,
-  lon: 2.35,
+  lat: 0.001,
+  lon: 0.002,
   zoneIds: zones.features.map((z) => z.properties.id),
 });
 console.log(res.zones[0]?.zone_name, res.zones[0]?.boundary_distance_meters);
@@ -310,7 +310,7 @@ status 0 for an out-of-range point, legacy `reference_point` included (nothing s
 
 ```typescript
 const zones = await client.zones.list({ venueId: 1 });
-const res = await client.spatial.analyzeCustomZones({ lat: 48.85, lon: 2.35, customZones: zones.features });
+const res = await client.spatial.analyzeCustomZones({ lat: 0.001, lon: 0.002, customZones: zones.features });
 const inside = res.containing_zones.map((z) => z.properties.name);
 ```
 
@@ -573,8 +573,8 @@ status 0 for an out-of-range point or a missing / non-positive `radiusMeters` wi
 ```typescript
 const pois = await client.venues.listPois({ venueId: 1 });
 const res = await client.spatial.analyzeCustomPois({
-  lat: 48.85,
-  lon: 2.35,
+  lat: 0.001,
+  lon: 0.002,
   customPois: pois.features,
   operation: 'within-radius',
   radiusMeters: 50,
@@ -644,7 +644,7 @@ status 0 for an out-of-range point or a numeric `maxAge` that is not finite or i
 #### Example
 
 ```typescript
-const res = await client.spatial.nearestAssets({ lat: 48.85, lon: 2.35, limit: 5, maxAge: '15m' });
+const res = await client.spatial.nearestAssets({ lat: 0.001, lon: 0.002, limit: 5, maxAge: '15m' });
 res.assets.forEach((a) => console.log(a.user_udid, a.distance_meters));
 ```
 

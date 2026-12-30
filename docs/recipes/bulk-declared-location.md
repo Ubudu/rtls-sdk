@@ -48,7 +48,7 @@ position server can detect its zone. Items are addressed by `mac_address` or `ex
 ```ts
 const result = await client.declaredLocations.bulkDeclare({
   assets: [{ mac_address: '025d4b000001' }, { mac_address: '025d4b000002' }],
-  shared_location: { lat: 48.8566, lng: 2.3522, level: 0, map_uuid: 'map-uuid-of-the-floor' },
+  shared_location: { lat: 0.001, lng: 0.002, level: 0, map_uuid: 'map-uuid-of-the-floor' },
   auto_create_virtual_assets: false,
 });
 console.log(result.success, result.failed, result.created);
@@ -86,7 +86,7 @@ Illustrative, read-only run:
 
 ```text
 planned declare: 1 asset (025d4b1a2b5b) on level 0, outside every zone
-planned point: 48.85660, 2.35220
+planned point: 0.00100, 0.00200
 expected budget: positions=1
 read-only pass: nothing written (start with --write to declare)
 DONE 24-bulk-declared-location

@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.1] - 2026-12-30
+
+Documentation: invented examples. The types, the functions and their behaviour are those of 0.3.0.
+
+- The examples in the comments of the type declarations (`dist/index.d.ts`, `dist/index.d.cts`), in the vendored
+  OpenAPI spec and in the guides use invented values throughout: ids that count up, a site at 0/0, times on the full
+  quarter of an hour.
+- The descriptions of the API operations in these comments are shorter and clearer.
+- `npm run test:contract` and `npm run test:pack` check that examples are invented.
+
 ## [0.3.0] - 2026-11-11
 
 Aligned with rtls-api 3.4.0. This is a breaking release: the API changes wherever 0.2.0 did not match what the

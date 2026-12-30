@@ -135,7 +135,7 @@ function flatPoi(item: unknown): Record<string, unknown> {
  * @example
  * ```typescript
  * const zones = await client.zones.list({ venueId: 1 });
- * const res = await client.spatial.analyzeCustomZones({ lat: 48.85, lon: 2.35, customZones: zones.features });
+ * const res = await client.spatial.analyzeCustomZones({ lat: 0.001, lon: 0.002, customZones: zones.features });
  * console.log(res.containing_zones.map((z) => z.properties.name));
  * ```
  */
@@ -169,7 +169,7 @@ export class SpatialResource extends ResourceBase {
    * @throws {ContextError} no namespace, or a non-integer `level`
    * @example
    * ```typescript
-   * const res = await client.spatial.zonesContainingPoint({ lat: 48.85, lon: 2.35, level: null });
+   * const res = await client.spatial.zonesContainingPoint({ lat: 0.001, lon: 0.002, level: null });
    * res.containing_zones.forEach((z) => console.log(z.properties.name, z.level));
    * ```
    */
@@ -300,8 +300,8 @@ export class SpatialResource extends ResourceBase {
    * ```typescript
    * const zones = await client.zones.list({ venueId: 1 });
    * const res = await client.spatial.zoneDistances({
-   *   lat: 48.85,
-   *   lon: 2.35,
+   *   lat: 0.001,
+   *   lon: 0.002,
    *   zoneIds: zones.features.map((z) => z.properties.id),
    * });
    * console.log(res.zones[0]?.zone_name, res.zones[0]?.boundary_distance_meters);
@@ -336,7 +336,7 @@ export class SpatialResource extends ResourceBase {
    * @example
    * ```typescript
    * const zones = await client.zones.list({ venueId: 1 });
-   * const res = await client.spatial.analyzeCustomZones({ lat: 48.85, lon: 2.35, customZones: zones.features });
+   * const res = await client.spatial.analyzeCustomZones({ lat: 0.001, lon: 0.002, customZones: zones.features });
    * const inside = res.containing_zones.map((z) => z.properties.name);
    * ```
    */
@@ -519,8 +519,8 @@ export class SpatialResource extends ResourceBase {
    * ```typescript
    * const pois = await client.venues.listPois({ venueId: 1 });
    * const res = await client.spatial.analyzeCustomPois({
-   *   lat: 48.85,
-   *   lon: 2.35,
+   *   lat: 0.001,
+   *   lon: 0.002,
    *   customPois: pois.features,
    *   operation: 'within-radius',
    *   radiusMeters: 50,
@@ -596,7 +596,7 @@ export class SpatialResource extends ResourceBase {
    *   below 1 ms once truncated (nothing sent); status 400 for `limit` outside 1–100 or an invalid `maxAge` string
    * @example
    * ```typescript
-   * const res = await client.spatial.nearestAssets({ lat: 48.85, lon: 2.35, limit: 5, maxAge: '15m' });
+   * const res = await client.spatial.nearestAssets({ lat: 0.001, lon: 0.002, limit: 5, maxAge: '15m' });
    * res.assets.forEach((a) => console.log(a.user_udid, a.distance_meters));
    * ```
    */

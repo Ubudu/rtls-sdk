@@ -79,7 +79,7 @@ await runExample('05-error-handling', async ({ client, config, log }) => {
 
   // 3. 400 from the server: a negative search radius.
   await expectError('invalid radius', ValidationError, () =>
-    client.spatial.zonesWithinRadius({ lat: 48.85, lon: 2.35, radiusMeters: -1 })
+    client.spatial.zonesWithinRadius({ lat: 0.001, lon: 0.002, radiusMeters: -1 })
   );
 
   // 4. Missing context: no namespace configured, nothing is sent. ContextError is also an RtlsError.

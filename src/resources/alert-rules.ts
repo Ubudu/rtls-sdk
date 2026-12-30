@@ -559,7 +559,7 @@ export class AlertRulesResource extends ResourceBase {
    * @throws {ContextError} when no namespace is given or set (nothing is sent)
    * @example
    * ```typescript
-   * await client.alertRules.removeRule('4c60fcf9-54f0-4d8a-bf8e-6e5f82b5c939');
+   * await client.alertRules.removeRule('00000000-0000-4000-8000-000000000001');
    * ```
    */
   async removeRule(ruleId: string, options?: CallContext & RequestOptions): Promise<AlertRuleSet> {
@@ -580,7 +580,7 @@ export class AlertRulesResource extends ResourceBase {
    * @throws {ContextError} when no namespace is given or set (nothing is sent)
    * @example
    * ```typescript
-   * await client.alertRules.setRuleEnabled('4c60fcf9-54f0-4d8a-bf8e-6e5f82b5c939', false);
+   * await client.alertRules.setRuleEnabled('00000000-0000-4000-8000-000000000001', false);
    * ```
    */
   async setRuleEnabled(

@@ -136,7 +136,7 @@ export class NavigationResource extends ResourceBase {
    * import { createRtlsClient } from 'ubudu-rtls-sdk';
    *
    * const client = createRtlsClient({ apiKey: process.env.RTLS_API_KEY, namespace: 'my-namespace', venueId: 42 });
-   * const route = await client.navigation.shortestPath({ start: 101, end: { lat: 48.85, lon: 2.35, level: 0 } });
+   * const route = await client.navigation.shortestPath({ start: 101, end: { lat: 0.001, lon: 0.002, level: 0 } });
    * console.log(route.distance, route.estimatedTime, route.path.length);
    * ```
    */

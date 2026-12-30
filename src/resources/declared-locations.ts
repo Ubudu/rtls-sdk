@@ -185,7 +185,7 @@ export class DeclaredLocationsResource extends ResourceBase {
    * ```typescript
    * const result = await client.declaredLocations.bulkDeclare({
    *   assets: [{ mac_address: 'AA:BB:CC:DD:EE:FF' }, { external_id: 'PALLET-42' }],
-   *   shared_location: { lat: 48.8566, lng: 2.3522, level: 0, source: 'api' },
+   *   shared_location: { lat: 0.001, lng: 0.002, level: 0, source: 'api' },
    * });
    * console.log(`${result.success} declared, ${result.failed} failed`, result.errors);
    * ```

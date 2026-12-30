@@ -120,7 +120,7 @@
           },
           "end_node_id": {
             "description": "Destination node identifier",
-            "example": 1757241092,
+            "example": 2003,
             "type": "number"
           },
           "prefer_elevator": {
@@ -130,7 +130,7 @@
           },
           "start_node_id": {
             "description": "Starting node identifier",
-            "example": 1757156887,
+            "example": 2001,
             "type": "number"
           }
         },
@@ -144,7 +144,7 @@
       "ActivityLog": {
         "properties": {
           "_id": {
-            "example": "60d21b4667d0d8992e610c85",
+            "example": "0123456789abcdef01234567",
             "type": "string"
           },
           "action": {
@@ -170,12 +170,12 @@
             "type": "string"
           },
           "timestamp": {
-            "example": "2023-06-22T10:00:00.000Z",
+            "example": "2026-01-05T08:00:00.000Z",
             "format": "date-time",
             "type": "string"
           },
           "userId": {
-            "example": "user123",
+            "example": "user1",
             "type": "string"
           }
         },
@@ -230,24 +230,24 @@
             "type": "string"
           },
           "createdBy": {
-            "example": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+            "example": "aaaaaaaaaabbbbbbbbbbccccccccccdddddddddd",
             "type": "string"
           },
           "data": {
             "type": "object"
           },
           "dateChanged": {
-            "example": 1745547629256,
+            "example": 1768204800000,
             "format": "int64",
             "type": "integer"
           },
           "dateCreated": {
-            "example": 1744620101741,
+            "example": 1767600000000,
             "format": "int64",
             "type": "integer"
           },
           "external_id": {
-            "example": "test",
+            "example": "EXT-001",
             "type": "string"
           },
           "model": {
@@ -275,11 +275,11 @@
             "type": "string"
           },
           "user_name": {
-            "example": "test",
+            "example": "Pallet 1",
             "type": "string"
           },
           "user_udid": {
-            "example": "123000456000",
+            "example": "00005e005301",
             "type": "string"
           }
         },
@@ -300,13 +300,13 @@
           },
           "dateChanged": {
             "description": "Asset last modified timestamp",
-            "example": 1746215757713,
+            "example": 1768204800000,
             "format": "int64",
             "type": "integer"
           },
           "dateCreated": {
             "description": "Asset creation timestamp",
-            "example": 1744620101741,
+            "example": 1767600000000,
             "format": "int64",
             "type": "integer"
           },
@@ -314,13 +314,13 @@
             "properties": {
               "lat": {
                 "description": "Latitude coordinate",
-                "example": 48.882767757284626,
+                "example": 0.001,
                 "format": "float",
                 "type": "number"
               },
               "lon": {
                 "description": "Longitude coordinate",
-                "example": 2.3131810609468655,
+                "example": 0.002,
                 "format": "float",
                 "type": "number"
               }
@@ -329,7 +329,7 @@
           },
           "map_uuid": {
             "description": "UUID of the map where the asset is located",
-            "example": "c1d8f3a7b5e903d2c6f4a108b9e7d5c2",
+            "example": "00112233445566778899aabbccddeeff",
             "type": "string"
           },
           "model": {
@@ -349,7 +349,7 @@
           },
           "timestamp": {
             "description": "Time when the position was recorded (epoch milliseconds)",
-            "example": 1746637564953,
+            "example": 1768467600000,
             "format": "int64",
             "type": "integer"
           },
@@ -364,12 +364,12 @@
               },
               "external_id": {
                 "description": "External identifier for the user",
-                "example": "test",
+                "example": "EXT-001",
                 "type": "string"
               },
               "name": {
                 "description": "User name",
-                "example": "test",
+                "example": "Pallet 1",
                 "type": "string"
               },
               "tags": {
@@ -382,7 +382,7 @@
               },
               "udid": {
                 "description": "Unique device identifier",
-                "example": "123000456000",
+                "example": "00005e005301",
                 "type": "string"
               }
             },
@@ -397,12 +397,12 @@
               },
               "id": {
                 "description": "Unique identifier for the zone",
-                "example": 1744365018,
+                "example": 101,
                 "type": "integer"
               },
               "name": {
                 "description": "Display name for the zone",
-                "example": "Test",
+                "example": "Zone A",
                 "type": "string"
               },
               "tags": {
@@ -455,8 +455,8 @@
         "properties": {
           "deleted": {
             "example": [
-              "mac_address_1",
-              "mac_address_3"
+              "00005e005301",
+              "00005e005303"
             ],
             "items": {
               "type": "string"
@@ -465,7 +465,7 @@
           },
           "not_found": {
             "example": [
-              "mac_address_2"
+              "00005e005302"
             ],
             "items": {
               "type": "string"
@@ -483,8 +483,8 @@
         "properties": {
           "created": {
             "example": [
-              "123000456001",
-              "123000456002"
+              "00005e005302",
+              "00005e005303"
             ],
             "items": {
               "type": "string"
@@ -600,7 +600,7 @@
         "properties": {
           "app_namespace": {
             "description": "The namespace UUID associated with the asset",
-            "example": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "type": "string"
           },
           "color": {
@@ -610,7 +610,7 @@
           },
           "createdBy": {
             "description": "Identifier of the user who created the asset",
-            "example": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+            "example": "aaaaaaaaaabbbbbbbbbbccccccccccdddddddddd",
             "type": "string"
           },
           "data": {
@@ -622,36 +622,36 @@
           },
           "dateChanged": {
             "description": "Timestamp when the asset was last changed (milliseconds)",
-            "example": 1746215757713,
+            "example": 1768204800000,
             "format": "int64",
             "type": "integer"
           },
           "dateCreated": {
             "description": "Timestamp when the asset was created (milliseconds)",
-            "example": 1744620101741,
+            "example": 1767600000000,
             "format": "int64",
             "type": "integer"
           },
           "external_id": {
             "description": "External identifier for the asset",
-            "example": "test",
+            "example": "EXT-001",
             "type": "string"
           },
           "lat": {
             "description": "Latitude coordinate",
-            "example": 48.882767757284626,
+            "example": 0.001,
             "format": "float",
             "type": "number"
           },
           "lon": {
             "description": "Longitude coordinate",
-            "example": 2.3131810609468655,
+            "example": 0.002,
             "format": "float",
             "type": "number"
           },
           "map_uuid": {
             "description": "UUID of the map where the asset is located",
-            "example": "c1d8f3a7b5e903d2c6f4a108b9e7d5c2",
+            "example": "00112233445566778899aabbccddeeff",
             "type": "string"
           },
           "model": {
@@ -671,7 +671,7 @@
           },
           "prev_pos_distance": {
             "description": "Distance from previous position in meters",
-            "example": 5.978605106892828,
+            "example": 6.1,
             "format": "float",
             "type": "number"
           },
@@ -682,7 +682,7 @@
           },
           "speed": {
             "description": "Speed calculated from previous position (distance/time) in meters/second",
-            "example": 0.020545034731590472,
+            "example": 0.02,
             "format": "float",
             "type": "number"
           },
@@ -704,7 +704,7 @@
           },
           "timestamp": {
             "description": "Timestamp when the position was last updated",
-            "example": "2025-05-07T18:29:06Z",
+            "example": "2026-01-15T09:00:00.000Z",
             "format": "date-time",
             "type": "string"
           },
@@ -715,12 +715,12 @@
           },
           "user_name": {
             "description": "Display name for the asset",
-            "example": "test",
+            "example": "Pallet 1",
             "type": "string"
           },
           "user_udid": {
             "description": "Unique device identifier for the asset (MAC address)",
-            "example": "123000456000",
+            "example": "00005e005301",
             "type": "string"
           },
           "zone": {
@@ -733,12 +733,12 @@
               },
               "id": {
                 "description": "Unique identifier for the zone",
-                "example": 1744365018,
+                "example": 101,
                 "type": "integer"
               },
               "name": {
                 "description": "Display name for the zone",
-                "example": "Test",
+                "example": "Zone A",
                 "type": "string"
               },
               "tags": {
@@ -756,7 +756,7 @@
         "type": "object"
       },
       "ChannelConnection": {
-        "description": "A per-user channel connection (§6.3). GET never returns secret material (§17/H4).",
+        "description": "A connection of one user to a channel. Secrets are never returned.",
         "properties": {
           "_id": {
             "type": "string"
@@ -779,7 +779,7 @@
             "type": "number"
           },
           "credentials": {
-            "description": "Channel-specific. Secrets are write-only — GET returns a fingerprint only (§17/H4).",
+            "description": "Depends on the channel. Secrets can be written only; GET returns a fingerprint of them.",
             "type": "object"
           },
           "enabled": {
@@ -808,7 +808,7 @@
                   "type": "boolean"
                 },
                 "id": {
-                  "example": "60d21b4667d0d8992e610c85",
+                  "example": "0123456789abcdef01234567",
                   "type": "string"
                 },
                 "name": {
@@ -859,7 +859,7 @@
         "type": "object"
       },
       "CleanupPolicy": {
-        "description": "A per-user retention policy (§6.12), clamped to the per-tenant cap (§6.5). Defaults 30/180 (D17).",
+        "description": "How long the items of one user are kept, at most as long as the namespace allows. Without a policy it is 30 and 180 days.",
         "properties": {
           "app_namespace": {
             "type": "string"
@@ -870,7 +870,7 @@
             "type": "integer"
           },
           "auto_purge_days": {
-            "description": "archived → purged after N days (safety-railed).",
+            "description": "archived → deleted after N days. Unread and pinned items and open alerts stay.",
             "example": 180,
             "type": "integer"
           },
@@ -886,11 +886,11 @@
       "Dashboard": {
         "properties": {
           "_id": {
-            "example": "60d21b4667d0d8992e610c85",
+            "example": "0123456789abcdef01234567",
             "type": "string"
           },
           "application_namespace": {
-            "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "type": "string"
           },
           "can_edit": {
@@ -898,12 +898,12 @@
             "type": "boolean"
           },
           "created_at": {
-            "example": "2023-06-22T10:00:00.000Z",
+            "example": "2026-01-05T08:00:00.000Z",
             "format": "date-time",
             "type": "string"
           },
           "created_by": {
-            "example": "user123",
+            "example": "user1",
             "type": "string"
           },
           "data": {
@@ -915,7 +915,7 @@
             "type": "string"
           },
           "dynamicVariables": {
-            "description": "Optional per-dashboard dynamic variables (no-code derived fields the UI compiles to Elasticsearch runtime fields). Absent on dashboards that never define a variable. Item shape is owned and validated client-side.",
+            "description": "Optional per-dashboard dynamic variables (fields derived from others, without code). Absent on dashboards that never define a variable. The form of an entry is that of the web application.",
             "items": {
               "type": "object"
             },
@@ -943,7 +943,7 @@
             "type": "array"
           },
           "updated_at": {
-            "example": "2023-06-22T10:00:00.000Z",
+            "example": "2026-01-05T08:00:00.000Z",
             "format": "date-time",
             "type": "string"
           }
@@ -961,7 +961,7 @@
       "DashboardCreateRequest": {
         "properties": {
           "application_namespace": {
-            "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "type": "string"
           },
           "data": {
@@ -1055,7 +1055,7 @@
       "DashboardUpdateRequest": {
         "properties": {
           "application_namespace": {
-            "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "type": "string"
           },
           "data": {
@@ -1124,7 +1124,7 @@
           },
           "lat": {
             "description": "Latitude (-90 to 90)",
-            "example": 48.8566,
+            "example": 0.001,
             "format": "double",
             "type": "number"
           },
@@ -1135,7 +1135,7 @@
           },
           "lng": {
             "description": "Longitude (-180 to 180)",
-            "example": 2.3522,
+            "example": 0.002,
             "format": "double",
             "type": "number"
           },
@@ -1293,27 +1293,27 @@
           "example_queries": {
             "properties": {
               "complex_example": {
-                "example": "GET /api/assets/namespace1?status:eq:active&location.zone:starts:Zone-A&value:between:100,500&tags:all:critical,monitored&sort=value:desc,name:asc&fields=id,name,value,location&page=1&limit=25",
+                "example": "GET /assets/namespace1?status:eq:active&location.zone:starts:Zone-A&value:between:100,500&tags:all:critical,monitored&sort=value:desc,name:asc&fields=id,name,value,location&page=1&limit=25",
                 "type": "string"
               },
               "multiple_filters": {
-                "example": "GET /api/assets/namespace1?status:eq:active&value:gt:100&tags:elem:important",
+                "example": "GET /assets/namespace1?status:eq:active&value:gt:100&tags:elem:important",
                 "type": "string"
               },
               "simple_filter": {
-                "example": "GET /api/venues/namespace1?status:eq:active",
+                "example": "GET /venues/namespace1?status:eq:active",
                 "type": "string"
               },
               "with_field_selection": {
-                "example": "GET /api/maps/namespace1?fields=id,name,zones.count&sort=name:asc",
+                "example": "GET /venues/namespace1/1001/maps?fields=id,name&sort=name:asc",
                 "type": "string"
               },
               "with_pagination": {
-                "example": "GET /api/pois/namespace1?type:eq:exit&page=2&limit=20",
+                "example": "GET /venues/namespace1/1001/pois?properties.type:eq:exit&page=2&limit=20",
                 "type": "string"
               },
               "with_sorting": {
-                "example": "GET /api/zones/namespace1?level:eq:1&sort=name:asc,created:desc",
+                "example": "GET /venues/namespace1/1001/zones?properties.level:eq:1&sort=name:asc,created:desc",
                 "type": "string"
               }
             },
@@ -1323,7 +1323,7 @@
         "type": "object"
       },
       "ForwardingRule": {
-        "description": "A per-user forwarding rule (§6.4). Matches when ALL present `match` clauses pass.",
+        "description": "A forwarding rule of one user. It matches when ALL clauses present in `match` do.",
         "properties": {
           "_id": {
             "type": "string"
@@ -1460,19 +1460,19 @@
       "MappingProfile": {
         "properties": {
           "_id": {
-            "example": "60d21b4667d0d8992e610c85",
+            "example": "0123456789abcdef01234567",
             "type": "string"
           },
           "applicationId": {
-            "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "type": "string"
           },
           "createdBy": {
-            "example": "user123",
+            "example": "user1",
             "type": "string"
           },
           "dateCreated": {
-            "example": "2023-06-22T10:00:00.000Z",
+            "example": "2026-01-05T08:00:00.000Z",
             "format": "date-time",
             "type": "string"
           },
@@ -1541,10 +1541,10 @@
           "node_ids": {
             "description": "Array of node IDs to visit",
             "example": [
-              1757114005,
-              1757141466,
-              1757243971,
-              1757162199
+              2001,
+              2002,
+              2003,
+              2004
             ],
             "items": {
               "type": "number"
@@ -1565,7 +1565,7 @@
               },
               "start_node_id": {
                 "description": "Fixed starting node (otherwise optimized)",
-                "example": 1757114005,
+                "example": 2001,
                 "type": "number"
               }
             },
@@ -1629,9 +1629,9 @@
           "node_ids": {
             "description": "Ordered array of node IDs forming the path",
             "example": [
-              1757114005,
-              1757114006,
-              1757114007
+              2001,
+              2002,
+              2003
             ],
             "items": {
               "type": "number"
@@ -1706,8 +1706,8 @@
             "properties": {
               "coordinates": {
                 "example": [
-                  1.8510675430297854,
-                  47.97776382702363
+                  0.0025,
+                  0.0015
                 ],
                 "items": {
                   "type": "number"
@@ -1719,7 +1719,7 @@
                 "type": "number"
               },
               "id": {
-                "example": 1757162199,
+                "example": 301,
                 "type": "number"
               },
               "level": {
@@ -1744,10 +1744,10 @@
         "type": "object"
       },
       "Notification": {
-        "description": "A per-recipient inbox item (§6.7). One bus event fans out to one item per recipient.",
+        "description": "An item in the inbox of one recipient. One event gives one item to each recipient.",
         "properties": {
           "_id": {
-            "example": "60d21b4667d0d8992e610c85",
+            "example": "0123456789abcdef01234567",
             "type": "string"
           },
           "acked_at": {
@@ -1762,7 +1762,7 @@
             "type": "boolean"
           },
           "app_namespace": {
-            "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "type": "string"
           },
           "archived": {
@@ -1777,7 +1777,7 @@
             "type": "object"
           },
           "body": {
-            "description": "Markdown body, treated as UNTRUSTED (sanitized at render).",
+            "description": "Markdown, written by other people. Clean it before it is shown as HTML.",
             "type": "string"
           },
           "conversation_id": {
@@ -1788,7 +1788,7 @@
             "type": "number"
           },
           "deliveries": {
-            "description": "Per-channel forwarding outcome (§6.6). Never carries secrets/raw errors.",
+            "description": "What became of it in each channel.",
             "items": {
               "properties": {
                 "channel": {
@@ -1815,8 +1815,8 @@
             "type": "array"
           },
           "event_id": {
-            "description": "Links back to the bus event. Unique per (event_id, user_id).",
-            "example": "a1b2c3d4-e5f6-7890-abcd-ef0123456789",
+            "description": "The event this item comes from. Unique for each user.",
+            "example": "00000000-0000-4000-8000-000000000003",
             "type": "string"
           },
           "event_type": {
@@ -1832,7 +1832,7 @@
             "type": "string"
           },
           "mission": {
-            "description": "Mission-only (§6.7): { assignee, status, due }",
+            "description": "Only with a mission: { assignee, status, due }",
             "type": "object"
           },
           "mission_id": {
@@ -1842,7 +1842,7 @@
             "type": "boolean"
           },
           "params": {
-            "description": "Opaque passthrough (backgroundColor, displayMessage, style, …).",
+            "description": "Passed on as it was sent (backgroundColor, displayMessage, style, …).",
             "type": "object"
           },
           "pinned": {
@@ -1860,7 +1860,7 @@
             "type": "string"
           },
           "search_text": {
-            "description": "Denormalized display-only search text. Never reflected into a regex (§17/H3).",
+            "description": "The text that the search looks in.",
             "type": "string"
           },
           "severity": {
@@ -1876,7 +1876,7 @@
             "type": "number"
           },
           "source": {
-            "description": "Server-stamped from the authenticated principal — never client-trusted (§17/C2).",
+            "description": "Who made it. Set by the server from the login.",
             "enum": [
               "rule_engine",
               "agent",
@@ -1898,8 +1898,8 @@
             "type": "string"
           },
           "user_id": {
-            "description": "Recipient (Keycloak sub). Server-scoped — never client-settable.",
-            "example": "f7c2a9e1-0b3d-4a8e-9c1f-2d4b6a8c0e1f",
+            "description": "Recipient, as named by the `sub` of the token. Set by the server.",
+            "example": "00000000-0000-4000-8000-000000000002",
             "type": "string"
           },
           "zone": {
@@ -1910,7 +1910,7 @@
         "type": "object"
       },
       "NotificationSendRequest": {
-        "description": "Create/send a notification (agents/operators, §13.1). `source`/`source_ref` are server-stamped and ignored if supplied.",
+        "description": "A notification to send. `source` and `source_ref` are set by the server; a value that is sent along is ignored.",
         "properties": {
           "body": {
             "description": "Markdown",
@@ -1950,7 +1950,7 @@
             "type": "object"
           },
           "recipients": {
-            "description": "Alias mapped to event `targets` (§6.1). Cross-user targets require the send_notifications role (§17/C2).",
+            "description": "Who gets it. Other users than the caller need the role send_notifications.",
             "items": {
               "properties": {
                 "id": {
@@ -2047,8 +2047,8 @@
           "coordinates": {
             "description": "[longitude, latitude] coordinates",
             "example": [
-              1.8511319160461428,
-              47.976313025198614
+              0.002,
+              0.001
             ],
             "items": {
               "type": "number"
@@ -2057,7 +2057,7 @@
           },
           "id": {
             "description": "Node identifier",
-            "example": 1757114005,
+            "example": 2001,
             "type": "number"
           },
           "level": {
@@ -2095,7 +2095,7 @@
           },
           "from": {
             "description": "Starting node ID",
-            "example": 1757114005,
+            "example": 2001,
             "type": "number"
           },
           "time": {
@@ -2105,7 +2105,7 @@
           },
           "to": {
             "description": "Ending node ID",
-            "example": 1757114006,
+            "example": 2002,
             "type": "number"
           }
         },
@@ -2125,7 +2125,7 @@
             "type": "integer"
           },
           "timeout": {
-            "description": "Timeout for Service Bus confirmation. Go duration format.",
+            "description": "How long to wait for a confirmation, as a duration like 5m0s.",
             "example": "5m0s",
             "type": "string"
           }
@@ -2138,7 +2138,7 @@
         "type": "object"
       },
       "RecipientMapping": {
-        "description": "One admin recipient mapping (§6.9). Addresses alerts by responsibility (role / zone / explicit user).",
+        "description": "Who gets which alerts, by role, zone or user. Set by an administrator.",
         "properties": {
           "channels": {
             "items": {
@@ -2158,11 +2158,11 @@
             "type": "boolean"
           },
           "id": {
-            "description": "Server-assigned id within the namespace's mappings array.",
+            "description": "Given by the server; unique in the namespace.",
             "type": "string"
           },
           "match": {
-            "description": "Same §6.4 match grammar as a forwarding rule.",
+            "description": "The same clauses as in a forwarding rule.",
             "properties": {
               "asset_tags": {
                 "items": {
@@ -2200,7 +2200,7 @@
             "type": "object"
           },
           "recipients": {
-            "description": "Resolves to a user_id set at dispatch time. roles/zone_responsibles resolution is deferred (persisted, not yet resolved).",
+            "description": "Resolved to users when the alert is sent. So far only `user_ids` has an effect; `roles` and `zone_responsibles` are stored.",
             "properties": {
               "roles": {
                 "items": {
@@ -2227,7 +2227,7 @@
         "type": "object"
       },
       "SavedView": {
-        "description": "A per-user saved smart view (§6.11) — a named search (§14.2 grammar) pinned in the drawer.",
+        "description": "A saved view of one user, a search with a name.",
         "properties": {
           "_id": {
             "type": "string"
@@ -2243,7 +2243,7 @@
             "type": "string"
           },
           "query": {
-            "description": "The saved §14.2 search (q, match, state, from/to, group_by).",
+            "description": "The saved search (q, match, state, from/to, group_by).",
             "type": "object"
           },
           "user_id": {
@@ -2256,7 +2256,7 @@
         "properties": {
           "end_node_id": {
             "description": "Destination node identifier",
-            "example": 1757167128,
+            "example": 2002,
             "type": "number"
           },
           "options": {
@@ -2264,7 +2264,7 @@
           },
           "start_node_id": {
             "description": "Starting node identifier",
-            "example": 1757114005,
+            "example": 2001,
             "type": "number"
           }
         },
@@ -2293,7 +2293,7 @@
           },
           "external_id": {
             "description": "External identifier",
-            "example": "ext-001",
+            "example": "EXT-001",
             "type": "string"
           },
           "model": {
@@ -2310,13 +2310,13 @@
             "properties": {
               "lat": {
                 "description": "Latitude coordinate",
-                "example": 48.8567,
+                "example": 0.0015,
                 "format": "float",
                 "type": "number"
               },
               "lon": {
                 "description": "Longitude coordinate",
-                "example": 2.3523,
+                "example": 0.0025,
                 "format": "float",
                 "type": "number"
               }
@@ -2335,18 +2335,18 @@
           },
           "timestamp": {
             "description": "Position timestamp",
-            "example": "2025-05-07T18:29:06Z",
+            "example": "2026-01-15T09:00:00.000Z",
             "format": "date-time",
             "type": "string"
           },
           "user_name": {
             "description": "Asset name",
-            "example": "Asset 1",
+            "example": "Pallet 1",
             "type": "string"
           },
           "user_udid": {
             "description": "Unique device identifier (MAC address)",
-            "example": "123000456000",
+            "example": "00005e005301",
             "type": "string"
           },
           "zone": {
@@ -2357,7 +2357,7 @@
                 "type": "string"
               },
               "id": {
-                "example": 1744365018,
+                "example": 101,
                 "type": "integer"
               },
               "name": {
@@ -2388,13 +2388,13 @@
             "properties": {
               "lat": {
                 "description": "Reference latitude",
-                "example": 48.8566,
+                "example": 0.001,
                 "format": "float",
                 "type": "number"
               },
               "lon": {
                 "description": "Reference longitude",
-                "example": 2.3522,
+                "example": 0.002,
                 "format": "float",
                 "type": "number"
               }
@@ -2448,7 +2448,7 @@
                   "type": "integer"
                 },
                 "id": {
-                  "example": "60d21b4667d0d8992e610c85",
+                  "example": "0123456789abcdef01234567",
                   "type": "string"
                 },
                 "name": {
@@ -2515,7 +2515,7 @@
   "paths": {
     "/admin/{namespace}/services": {
       "get": {
-        "description": "For each valid service (esl, ble-comms) reports every live registered INSTANCE (`instances[]` — multiple boxes may share a namespace, e.g. one per physical site) with per-instance mode (push = live callbackUrl; pull-only = NAT'd heartbeat without one), heartbeat freshness (Redis TTL remaining, seconds), session start and origin IP. Top-level summary fields aggregate across instances (registered = any live; ttl_s/last_seen_s = freshest; registered_at = oldest; callbackUrl = first push instance) for backward compatibility. Also reports whether a secret is provisioned (keyId + updated_at — the secret value is NEVER returned) and whether a service_config row has been materialized. Requires an admin role and namespace access.",
+        "description": "For administrators.",
         "parameters": [
           {
             "in": "path",
@@ -2528,7 +2528,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Per-service status list."
+            "description": "The services with their state"
           },
           "403": {
             "description": "Insufficient role or namespace access"
@@ -2542,7 +2542,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Registration + secret status for every internal service in a namespace (WP-116)",
+        "summary": "List the services of a namespace",
         "tags": [
           "Internal Service Auth"
         ]
@@ -2550,7 +2550,7 @@
     },
     "/admin/{namespace}/services/{service}/config": {
       "get": {
-        "description": "Returns the stored config deep-merged over the code defaults (the same view `getServiceConfig` uses internally). If no row has been materialized yet, returns the code defaults with `materialized: false` so an admin UI can still show an editable template. Requires an admin role and namespace access.",
+        "description": "For administrators.",
         "parameters": [
           {
             "in": "path",
@@ -2575,7 +2575,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Effective config (merged over defaults). `materialized` is false when falling back to defaults."
+            "description": "The configuration; `materialized` is false when none was saved"
           },
           "400": {
             "description": "Invalid service"
@@ -2592,13 +2592,13 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Read the effective config for a (namespace, service) (WP-116 §14)",
+        "summary": "Read the configuration of a service",
         "tags": [
           "Internal Service Auth"
         ]
       },
       "put": {
-        "description": "Stores the config in rtls-api's unified service_config store. For service=esl, triggers best-effort push-on-change to EVERY live ESL instance (multi-instance fan-out; per-instance results returned); service=ble-comms stores only (rtls-api builds device commands from it). With INTEGRATIONS_ENABLED on, the effective config also goes as an integration-config socket event to the integrations serving the namespace with capability config (docs/integration-events-v0.1.2.yaml). Requires an admin role and namespace access.",
+        "description": "For administrators.",
         "parameters": [
           {
             "in": "path",
@@ -2623,7 +2623,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Config stored (esl response includes the push result)"
+            "description": "The configuration is stored"
           },
           "400": {
             "description": "Invalid service"
@@ -2640,7 +2640,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Set the config for a (namespace, service) — source of truth (WP-116 §14)",
+        "summary": "Set the configuration of a service",
         "tags": [
           "Internal Service Auth"
         ]
@@ -2648,7 +2648,7 @@
     },
     "/admin/{namespace}/services/{service}/secret": {
       "post": {
-        "description": "Generates a fresh per-(namespace, service) secret, stores it, and returns it ONCE. Re-calling rotates the secret. Stricter gate than the other admin endpoints — requires a realm-admin role (INTERNAL_SECRET_PROVISION_ROLES, default `realm-management:realm-admin`) and namespace access.",
+        "description": "For administrators.",
         "parameters": [
           {
             "in": "path",
@@ -2673,7 +2673,7 @@
         ],
         "responses": {
           "201": {
-            "description": "Secret created (returned once — never readable again)"
+            "description": "The secret, returned once"
           },
           "400": {
             "description": "Invalid service"
@@ -2690,7 +2690,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Provision (generate + store) the HMAC secret for a service",
+        "summary": "Create the secret of a service",
         "tags": [
           "Internal Service Auth"
         ]
@@ -2710,7 +2710,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Newest-first list of the caller's own artifacts"
+            "description": "The caller's own files with the newest first; the total is in X-Total-Count"
           }
         },
         "security": [
@@ -2721,7 +2721,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "List the caller's session artifacts (filename, bytes, created_at; X-Total-Count) — T15",
+        "summary": "List the files the agent made for the caller (filename, bytes, created_at)",
         "tags": [
           "AI Agent"
         ]
@@ -2752,7 +2752,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Clear the caller's whole session-artifact folder — confirm-first — T15",
+        "summary": "Delete all files the agent made for the caller",
         "tags": [
           "AI Agent"
         ]
@@ -2770,7 +2770,7 @@
             }
           },
           {
-            "description": "Bare filename; separators/traversal refused",
+            "description": "The name without a path",
             "in": "path",
             "name": "filename",
             "required": true,
@@ -2798,7 +2798,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Delete one of the caller's session artifacts (idempotent; the 7-day sweep stays the backstop) — T15",
+        "summary": "Delete one of these files",
         "tags": [
           "AI Agent"
         ]
@@ -2806,7 +2806,7 @@
     },
     "/ai-agent/{namespace}/artifacts/{sessionId}/{filename}": {
       "get": {
-        "description": "Serves HTML, JSON, CSV, or text files created by the AI agent during analysis. Files are sandboxed per user session and automatically cleaned up when session expires. HTML artifacts are served with Content-Security-Policy headers for safe rendering in iframes.",
+        "description": "An HTML, JSON, CSV or text file that the agent made for the user. It is removed when the session expires. An HTML file can be shown in an iframe.",
         "parameters": [
           {
             "description": "RTLS namespace UUID",
@@ -2818,7 +2818,7 @@
             }
           },
           {
-            "description": "Session id the artifact was created under (carried by the signed URL)",
+            "description": "The session in which the file was made; it is part of the link that the agent gives",
             "in": "path",
             "name": "sessionId",
             "required": true,
@@ -2869,7 +2869,7 @@
             "description": "Unauthorized"
           },
           "403": {
-            "description": "Access denied (path traversal attempt)"
+            "description": "Access denied"
           },
           "404": {
             "description": "File not found or session expired"
@@ -2883,7 +2883,7 @@
             "bearerAuth": []
           }
         ],
-        "summary": "Serve artifact file from agent session",
+        "summary": "Get a file the agent made",
         "tags": [
           "AI - Agent"
         ]
@@ -3202,7 +3202,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "The reports, with the total in X-Total-Count"
           }
         },
         "security": [
@@ -3213,7 +3213,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Library — own reports + namespace-published (X-Total-Count)",
+        "summary": "List the own reports and those published in the namespace",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3231,7 +3231,7 @@
         ],
         "responses": {
           "501": {
-            "description": "Skeleton (T1) — handler lands on the §26.2 board"
+            "description": "Not implemented"
           }
         },
         "security": [
@@ -3242,7 +3242,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Create a report (202 job — save IS a generation)",
+        "summary": "Create a report; it is run at once",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3262,7 +3262,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "Without `confirm` the answer says what would be done"
           }
         },
         "security": [
@@ -3273,7 +3273,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Multi-report operations (delete | clear_instances | prune_versions) — confirm-first, per-item results, purge excluded (§20.3)",
+        "summary": "One action on up to 100 reports — delete, clear_instances or prune_versions",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3293,7 +3293,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "The drafts"
           }
         },
         "security": [
@@ -3304,7 +3304,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "List the caller's authoring drafts (§19.1)",
+        "summary": "List the caller's drafts",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3324,7 +3324,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "The number of drafts that were cleared"
           }
         },
         "security": [
@@ -3363,7 +3363,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "Discarded"
           }
         },
         "security": [
@@ -3409,7 +3409,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "Without `confirm` the answer says what would be deleted; with it, it is deleted"
           }
         },
         "security": [
@@ -3420,7 +3420,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Soft delete (+ revoke all versions); ?purge=true owner-only hard delete",
+        "summary": "Delete a report; with ?purge=true for good (its owner only)",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3453,7 +3453,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "The report or the version"
           }
         },
         "security": [
@@ -3464,7 +3464,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Head + version summaries (?version=N for a payload)",
+        "summary": "One report with a summary of its versions, or one version in full (?version=N)",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3490,7 +3490,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "{ updated: names of the changed fields }"
           }
         },
         "security": [
@@ -3501,7 +3501,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Metadata; visibility 'namespace' requires publish_reports role",
+        "summary": "Change name, tags or visibility; to publish it in the namespace needs the role publish_reports",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3529,7 +3529,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "A variant that is not kept; its page is at view_url"
           }
         },
         "security": [
@@ -3540,7 +3540,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Regenerate (202 {instance_id}); typed param overrides only, never code",
+        "summary": "Run the report, with other values for its parameters if wanted",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3568,7 +3568,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "The runs"
           }
         },
         "security": [
@@ -3579,7 +3579,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Instance history / poll (narrative_status, runtime_drift included)",
+        "summary": "The runs of a report",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3607,7 +3607,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "Without `confirm` the answer says what would be removed; with it, it is removed"
           }
         },
         "security": [
@@ -3618,7 +3618,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Bulk clear instances (keep_last honored; confirm-first — §20)",
+        "summary": "Remove the runs of a report but the last ones (keep_last)",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3654,7 +3654,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "Deleted"
           }
         },
         "security": [
@@ -3665,7 +3665,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Delete one instance (+artifact +spilled doc — §20)",
+        "summary": "Delete one run with its page",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3699,7 +3699,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "The run"
           }
         },
         "security": [
@@ -3710,7 +3710,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "One instance",
+        "summary": "One run",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3746,7 +3746,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "The page"
           }
         },
         "security": [
@@ -3757,7 +3757,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Rendered artifact — SESSION-AUTH ONLY (decision F); private no-store; report CSP",
+        "summary": "The page of a run",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3796,7 +3796,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Clear ALL ephemeral variants of a report — confirm-first (§20.2) — T15",
+        "summary": "Delete all variants of a report",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3843,7 +3843,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Delete one ephemeral variant artifact (idempotent; owner-only) — T15",
+        "summary": "Delete one variant",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3869,7 +3869,7 @@
             }
           },
           {
-            "description": "variant-<ts>-<rand> as returned by POST …/generate {persist:'ephemeral'}",
+            "description": "As given by POST …/generate with {persist:'ephemeral'}",
             "in": "path",
             "name": "vid",
             "required": true,
@@ -3880,17 +3880,16 @@
         ],
         "responses": {
           "200": {
-            "description": "The compiled one-off variant HTML (private no-store",
-            "report CSP)": null
+            "description": "The page of the variant"
           },
           "400": {
-            "description": "BadVariantId"
+            "description": "No valid id of a variant"
           },
           "404": {
-            "description": "Not found / not yours (same-404)"
+            "description": "Not found"
           },
           "410": {
-            "description": "ArtifactExpired — with the re-run hint"
+            "description": "The page has expired; run it again"
           }
         },
         "security": [
@@ -3901,7 +3900,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Serve an EPHEMERAL variant artifact (no instance row behind it; T15)",
+        "summary": "The page of a variant that is not kept as a run",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3929,7 +3928,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "The new version"
           }
         },
         "security": [
@@ -3940,7 +3939,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "New version (202 job; base_version required — If-Match semantics)",
+        "summary": "New version; base_version names the one it was made from",
         "tags": [
           "AI Agent Reports"
         ]
@@ -3976,7 +3975,7 @@
         ],
         "responses": {
           "200": {
-            "description": "See the route contract (§7.1) — handlers live since T12"
+            "description": "Without `confirm` the answer says what would be removed; with it, it is removed"
           }
         },
         "security": [
@@ -3987,7 +3986,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Prune a version (never current_version, never the last — §6.2 guards)",
+        "summary": "Remove an old version, never the current one or the last",
         "tags": [
           "AI Agent Reports"
         ]
@@ -4015,14 +4014,13 @@
         ],
         "responses": {
           "302": {
-            "description": "Redirect to /instances/{iid}/view of the latest OK instance"
+            "description": "To the page of the latest good run"
           },
           "404": {
-            "description": "Not found / not yours (same-404) — or never generated OK (typed",
-            "with the generate hint)": null
+            "description": "Not found, or without a good run so far; a browser then gets a short page with a button that runs it"
           },
           "410": {
-            "description": "ReportDeleted"
+            "description": "The report was deleted"
           }
         },
         "security": [
@@ -4033,7 +4031,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Report-level view — 302 to the LATEST OK instance view (regeneration-stable link; T9b)",
+        "summary": "The page of the latest good run; this link stays the same",
         "tags": [
           "AI Agent Reports"
         ]
@@ -4073,7 +4071,7 @@
     },
     "/ai-agent/{namespace}/send": {
       "post": {
-        "description": "Send a prompt to user's AI agent session for interactive RTLS data analysis.\nCreates session on first use.\nReturns streaming Server-Sent Events (SSE) with responses.\n\n**Model Selection Modes:**\n- `quick` - Fastest, most cost-effective - best for simple queries (listings, lookups)\n- `standard` - Balanced capability and cost - good for most analysis tasks\n- `deep` - Most capable - for complex reasoning, predictions, comprehensive reports\n- `auto` - Automatically selects tier based on query complexity (adds ~200ms latency)\n\n**SSE Event Types:**\n- `start` - Session started: `{type: \"start\", userId: \"...\", turn_id?}`\n- `model_selection` - Tier selected: `{type: \"model_selection\", mode, tier, score, reason, latencyMs}`\n- `action_status` - Tool execution status: `{type: \"action_status\", action, toolName}`\n- `message` - Agent response chunk: `{type: \"message\", message: {...}}`\n- `done` - Completion with results: `{type: \"done\", artifactsCreated, deepLinks, modelSelection, usage, turn_id?, work_limit?}`\n- `error` - Error occurred: `{type: \"error\", error: \"...\", code?, turn_id?}`\n\n**Typed turn outcomes (WP-121 W0.7/W0.14).** A turn can end in three ways\nbesides plain text. Each is delivered so that a client which only knows the\nsix event types above still renders the right thing — the machine-readable\nsignal is additive, never the only carrier of the text:\n\n- *Refusal* (the model declined). Frames, in order:\n  `error` `{code: \"refusal\", error, message}` → `message` (an assistant\n  message whose single text block repeats the refusal text, `rtls_notice:\n  \"refusal\"`) → `done`. The `message` frame is what makes the refusal\n  readable: a terminal `done` overwrites bubble content with the accumulated\n  assistant text, so a typed frame alone would be wiped. The bubble keeps\n  error styling, which is correct — a refusal is an error outcome.\n- *Work limit* (`maxTurns` / `maxBudgetUsd` reached). Frames, in order:\n  the partial answer's `message` frames → `message` (an assistant message\n  whose text block appends the \"answer above may be incomplete\" notice,\n  `rtls_notice: \"work_limit\"`) → `done` carrying an additive\n  `work_limit: {code, message}` (`code` is `error_max_turns` or\n  `error_max_budget_usd`). Deliberately **no** `error` frame: the partial\n  answer is real output and must not be styled as a failure.\n- *Failure* (an exception in the turn). A single `error` frame\n  `{code: \"AGENT_ERROR\"}`, then the stream ends — no `done`.\n",
+        "description": "Send a prompt to user's AI agent session for interactive RTLS data analysis.\nCreates session on first use.\nReturns streaming Server-Sent Events (SSE) with responses.\n\n**Model Selection Modes:**\n- `quick` - Fastest, most cost-effective - best for simple queries (listings, lookups)\n- `standard` - Balanced capability and cost - good for most analysis tasks\n- `deep` - Most capable - for complex reasoning, predictions, comprehensive reports\n- `auto` - Automatically selects tier based on query complexity (adds ~200ms latency)\n\n**SSE Event Types:**\n- `start` - Session started: `{type: \"start\", userId: \"...\", turn_id?}`\n- `model_selection` - Tier selected: `{type: \"model_selection\", mode, tier, score, reason, latencyMs}`\n- `action_status` - Tool execution status: `{type: \"action_status\", action, toolName}`\n- `message` - Agent response chunk: `{type: \"message\", message: {...}}`\n- `done` - Completion with results: `{type: \"done\", artifactsCreated, deepLinks, modelSelection, usage, turn_id?, work_limit?}`\n- `error` - Error occurred: `{type: \"error\", error: \"...\", code?, turn_id?}`\n\n**How a turn can end.** Besides an ordinary answer there are three ways. A client\nthat knows only the six event types above shows each of them rightly: the text\nalways comes in a `message` or an `error`, the codes are an addition.\n\n- *Refusal* (the model declined). Frames, in order:\n  `error` `{code: \"refusal\", error, message}` → `message` (an assistant\n  message whose single text block repeats the refusal text, `rtls_notice:\n  \"refusal\"`) → `done`.\n- *Work limit* (the answer took too many steps). Frames, in order:\n  the partial answer's `message` frames → `message` (an assistant message\n  whose text block appends the \"answer above may be incomplete\" notice,\n  `rtls_notice: \"work_limit\"`) → `done` carrying an additive\n  `work_limit: {code, message}` (`code` is `error_max_turns` or\n  `error_max_budget_usd`). There is no `error` frame: the partial answer is\n  real and should not be shown as a failure.\n- *Failure* (an exception in the turn). A single `error` frame\n  `{code: \"AGENT_ERROR\"}`, then the stream ends — no `done`.\n",
         "parameters": [
           {
             "description": "RTLS namespace UUID",
@@ -4124,7 +4122,7 @@
           "200": {
             "content": {
               "text/event-stream": {
-                "example": "data: {\"type\":\"start\",\"userId\":\"user123\"}\ndata: {\"type\":\"model_selection\",\"mode\":\"auto\",\"tier\":\"standard\",\"score\":5,\"reason\":\"Analysis query\"}\ndata: {\"type\":\"message\",\"message\":{\"content\":\"Here is the analysis...\"}}\ndata: {\"type\":\"done\",\"artifactsCreated\":[],\"deepLinks\":[],\"modelSelection\":{\"mode\":\"auto\",\"tier\":\"standard\",\"score\":5}}\n",
+                "example": "data: {\"type\":\"start\",\"userId\":\"user1\"}\ndata: {\"type\":\"model_selection\",\"mode\":\"auto\",\"tier\":\"standard\",\"score\":5,\"reason\":\"Analysis query\"}\ndata: {\"type\":\"message\",\"message\":{\"content\":\"Here is the analysis...\"}}\ndata: {\"type\":\"done\",\"artifactsCreated\":[],\"deepLinks\":[],\"modelSelection\":{\"mode\":\"auto\",\"tier\":\"standard\",\"score\":5}}\n",
                 "schema": {
                   "description": "Server-Sent Events stream. Each event is JSON prefixed with \"data: \".\nEvents include: start, model_selection, action_status, message, done, error.\n",
                   "type": "object"
@@ -4370,7 +4368,7 @@
                     },
                     "jobId": {
                       "description": "Job identifier",
-                      "example": "550e8400-e29b-41d4-a716-446655440000",
+                      "example": "00000000-0000-4000-8000-000000000004",
                       "type": "string"
                     },
                     "progress": {
@@ -4535,7 +4533,7 @@
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -4690,7 +4688,7 @@
                         },
                         "type": "message"
                       },
-                      "id": "4c60fcf9-54f0-4d8a-bf8e-6e5f82b5c939"
+                      "id": "00000000-0000-4000-8000-000000000001"
                     }
                   ]
                 },
@@ -4775,7 +4773,7 @@
                         },
                         "type": "message"
                       },
-                      "id": "4c60fcf9-54f0-4d8a-bf8e-6e5f82b5c939"
+                      "id": "00000000-0000-4000-8000-000000000001"
                     }
                   ]
                 },
@@ -4827,11 +4825,11 @@
     },
     "/api/spatial/assets/:namespace/nearest-realtime": {
       "get": {
-        "description": "Returns assets nearest to a given latitude/longitude using real-time cached position data",
+        "description": "Returns assets nearest to a given latitude/longitude using their current positions",
         "parameters": [
           {
             "description": "Reference latitude in decimal degrees",
-            "example": 48.8566,
+            "example": 0.001,
             "in": "query",
             "name": "lat",
             "required": true,
@@ -4843,7 +4841,7 @@
           },
           {
             "description": "Reference longitude in decimal degrees",
-            "example": 2.3522,
+            "example": 0.002,
             "in": "query",
             "name": "lon",
             "required": true,
@@ -4855,7 +4853,7 @@
           },
           {
             "description": "Application namespace UUID",
-            "example": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "query",
             "name": "namespace",
             "required": true,
@@ -4966,11 +4964,11 @@
     },
     "/api/spatial/assets/:namespace/nearest-to-point": {
       "get": {
-        "description": "Returns assets nearest to a given latitude/longitude, prioritizing real-time data and falling back to Elasticsearch for historical data",
+        "description": "Returns the assets nearest to a given latitude/longitude, from the current positions and, where there are none, from the last known ones",
         "parameters": [
           {
             "description": "Reference latitude in decimal degrees",
-            "example": 48.8566,
+            "example": 0.001,
             "in": "query",
             "name": "lat",
             "required": true,
@@ -4982,7 +4980,7 @@
           },
           {
             "description": "Reference longitude in decimal degrees",
-            "example": 2.3522,
+            "example": 0.002,
             "in": "query",
             "name": "lon",
             "required": true,
@@ -4994,7 +4992,7 @@
           },
           {
             "description": "Application namespace UUID",
-            "example": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "query",
             "name": "namespace",
             "required": true,
@@ -5162,48 +5160,48 @@
                 "example": [
                   {
                     "action": "delete",
-                    "app_namespace": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
-                    "id": "1745596294256-0",
-                    "timestamp": "1745596294",
-                    "user": "rtls/rt_analysis_engine"
+                    "app_namespace": "0123456789abcdef0123456789abcdef01234567",
+                    "id": "1768469400000-0",
+                    "timestamp": "1768467600",
+                    "user": "user2"
                   },
                   {
                     "action": "update",
-                    "app_namespace": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+                    "app_namespace": "0123456789abcdef0123456789abcdef01234567",
                     "data": {
-                      "createdBy": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+                      "createdBy": "aaaaaaaaaabbbbbbbbbbccccccccccdddddddddd",
                       "data": {},
-                      "dateChanged": 1745596011448,
-                      "dateCreated": 1745595998847,
-                      "external_id": "delete me",
+                      "dateChanged": 1768204800000,
+                      "dateCreated": 1767600000000,
+                      "external_id": "EXT-001",
                       "model": "default",
                       "tags": [],
                       "targetApplications": [],
                       "user_motion": "default",
-                      "user_name": "1",
-                      "user_udid": "000000000001"
+                      "user_name": "Pallet 1",
+                      "user_udid": "00005e005301"
                     },
-                    "id": "1745596011452-0",
-                    "timestamp": "1745596011",
-                    "user": "staff"
+                    "id": "1768204800000-0",
+                    "timestamp": "1768204800",
+                    "user": "user1"
                   },
                   {
                     "action": "create",
-                    "app_namespace": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+                    "app_namespace": "0123456789abcdef0123456789abcdef01234567",
                     "data": {
-                      "createdBy": "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c",
+                      "createdBy": "aaaaaaaaaabbbbbbbbbbccccccccccdddddddddd",
                       "data": {},
-                      "dateCreated": 1745595998847,
+                      "dateCreated": 1767600000000,
                       "model": "default",
                       "tags": [],
                       "targetApplications": [],
                       "user_motion": "default",
-                      "user_name": "1",
-                      "user_udid": "000000000001"
+                      "user_name": "Pallet 1",
+                      "user_udid": "00005e005301"
                     },
-                    "id": "1745595998850-0",
-                    "timestamp": "1745595998",
-                    "user": "staff"
+                    "id": "1767600000000-0",
+                    "timestamp": "1767600000",
+                    "user": "user1"
                   }
                 ],
                 "schema": {
@@ -5423,7 +5421,7 @@
               "application/json": {
                 "example": {
                   "app_namespace": {
-                    "7b3c5f9d2e8a6b1c4d7e9f3a2b5c8d1e4f7a9b3c": {
+                    "0123456789abcdef0123456789abcdef01234567": {
                       "create": 22,
                       "delete": 42,
                       "update": 148
@@ -5439,7 +5437,7 @@
                     "update": 146
                   },
                   "user": {
-                    "staff": {
+                    "user1": {
                       "create": 22,
                       "delete": 42,
                       "update": 2
@@ -6106,8 +6104,8 @@
                   "summary": "Clear by external IDs",
                   "value": {
                     "external_ids": [
-                      "RFID-001234",
-                      "RFID-005678"
+                      "EXT-001",
+                      "EXT-002"
                     ]
                   }
                 },
@@ -6115,8 +6113,8 @@
                   "summary": "Clear by MAC addresses",
                   "value": {
                     "mac_addresses": [
-                      "aabbccddeeff",
-                      "112233445566"
+                      "00005e005301",
+                      "00005e005302"
                     ]
                   }
                 }
@@ -6126,8 +6124,8 @@
                   "external_ids": {
                     "description": "Array of external IDs to clear",
                     "example": [
-                      "RFID-001234",
-                      "RFID-005678"
+                      "EXT-001",
+                      "EXT-002"
                     ],
                     "items": {
                       "type": "string"
@@ -6137,8 +6135,8 @@
                   "mac_addresses": {
                     "description": "Array of MAC addresses to clear",
                     "example": [
-                      "aabbccddeeff",
-                      "112233445566"
+                      "00005e005301",
+                      "00005e005302"
                     ],
                     "items": {
                       "type": "string"
@@ -6223,8 +6221,8 @@
                     "auto_create_virtual_assets": true,
                     "default_asset_model": "PALLET",
                     "shared_location": {
-                      "lat": 48.8566,
-                      "lng": 2.3522,
+                      "lat": 0.001,
+                      "lng": 0.002,
                       "source": "api"
                     }
                   }
@@ -6234,16 +6232,16 @@
                   "value": {
                     "assets": [
                       {
-                        "external_id": "RFID-001234"
+                        "external_id": "EXT-001"
                       },
                       {
-                        "external_id": "RFID-005678"
+                        "external_id": "EXT-002"
                       }
                     ],
                     "shared_location": {
-                      "lat": 48.8566,
-                      "lng": 2.3522,
-                      "poi_id": 12345,
+                      "lat": 0.001,
+                      "lng": 0.002,
+                      "poi_id": 301,
                       "poi_name": "Loading Dock A",
                       "source": "rfid"
                     }
@@ -6255,19 +6253,19 @@
                     "assets": [
                       {
                         "declared_location": {
-                          "lat": 48.8566,
-                          "lng": 2.3522,
+                          "lat": 0.001,
+                          "lng": 0.002,
                           "source": "api"
                         },
-                        "mac_address": "aabbccddeeff"
+                        "mac_address": "00005e005301"
                       },
                       {
                         "declared_location": {
-                          "lat": 48.8567,
-                          "lng": 2.3523,
+                          "lat": 0.0015,
+                          "lng": 0.0025,
                           "source": "api"
                         },
-                        "mac_address": "112233445566"
+                        "mac_address": "00005e005302"
                       }
                     ]
                   }
@@ -6284,12 +6282,12 @@
                         },
                         "external_id": {
                           "description": "External identifier (RFID, WMS ID, etc.)",
-                          "example": "RFID-001234",
+                          "example": "EXT-001",
                           "type": "string"
                         },
                         "mac_address": {
                           "description": "MAC address (12 hex chars)",
-                          "example": "aabbccddeeff",
+                          "example": "00005e005301",
                           "type": "string"
                         }
                       },
@@ -6340,7 +6338,7 @@
                   "duplicateId": {
                     "value": {
                       "error": "DL_013",
-                      "message": "Duplicate identifier in request: RFID-001234"
+                      "message": "Duplicate identifier in request: EXT-001"
                     }
                   },
                   "emptyArray": {
@@ -6467,7 +6465,7 @@
                           "type": "string"
                         },
                         "virus_scan_engine": {
-                          "description": "Scanner engine version (e.g., ClamAV 1.0.9)",
+                          "description": "The scanner that looked at the file",
                           "type": "string"
                         },
                         "virus_scan_status": {
@@ -6803,7 +6801,7 @@
                       "type": "string"
                     },
                     "virus_scan_engine": {
-                      "description": "Scanner engine version (e.g., ClamAV 1.0.9)",
+                      "description": "The scanner that looked at the file",
                       "type": "string"
                     },
                     "virus_scan_status": {
@@ -7055,7 +7053,7 @@
     },
     "/cache/{app_namespace}/positions/{mac_address}": {
       "get": {
-        "description": "Retrieves the cached position for a specific asset by its MAC address. The cached position is retrieved from a Redis hash using the MAC address as the field key.",
+        "description": "Retrieves the cached position for a specific asset by its MAC address.",
         "parameters": [
           {
             "description": "The namespace UUID associated with the cached position",
@@ -7716,14 +7714,14 @@
                       "permissions": [
                         "view"
                       ],
-                      "username": "user123"
+                      "username": "user1"
                     },
                     {
                       "permissions": [
                         "view",
                         "edit"
                       ],
-                      "username": "admin456"
+                      "username": "user2"
                     }
                   ]
                 },
@@ -7860,8 +7858,8 @@
               "schema": {
                 "example": {
                   "usernames": [
-                    "user123",
-                    "admin456"
+                    "user1",
+                    "user2"
                   ]
                 },
                 "properties": {
@@ -7981,7 +7979,7 @@
                     "data": [
                       {
                         "dateAdded": null,
-                        "dateChanged": 1744377227507,
+                        "dateChanged": 1768204800000,
                         "defaults": {
                           "color": null,
                           "path": null
@@ -8024,7 +8022,7 @@
                             "type": "array"
                           },
                           {
-                            "dateChanged": 1744191792833,
+                            "dateChanged": 1768204800000,
                             "key": "path",
                             "showInTagPairingApp": true,
                             "type": "string",
@@ -8175,7 +8173,7 @@
                   "data": [
                     {
                       "dateAdded": null,
-                      "dateChanged": 1744377227507,
+                      "dateChanged": 1768204800000,
                       "defaults": {
                         "color": null,
                         "path": null
@@ -8218,7 +8216,7 @@
                           "type": "array"
                         },
                         {
-                          "dateChanged": 1744191792833,
+                          "dateChanged": 1768204800000,
                           "key": "path",
                           "showInTagPairingApp": true,
                           "type": "string",
@@ -8393,30 +8391,30 @@
                     "event": {
                       "params": {
                         "coalescence": 20,
-                        "coalescence_group": "test_123000456000",
+                        "coalescence_group": "test_00005e005301",
                         "duration": 2000,
                         "style": "info",
-                        "text": "test - 123000456000 - /Root/Lv 1/",
+                        "text": "Pallet 1 - 00005e005301 - /Root/Lv 1/",
                         "title": "Example"
                       },
                       "style": "info",
                       "title": "Example",
                       "type": "message"
                     },
-                    "map_uuid": "c1d8f3a7b5e903d2c6f4a108b9e7d5c2",
-                    "timestamp": 1745596370276,
+                    "map_uuid": "00112233445566778899aabbccddeeff",
+                    "timestamp": 1768467600000,
                     "user": {
                       "data": {
-                        "rand_num": 77.63089824215605
+                        "rand_num": 100
                       },
                       "device_info": {
                         "model": null
                       },
-                      "external_id": "test",
-                      "name": "test",
+                      "external_id": "EXT-001",
+                      "name": "Pallet 1",
                       "tags": [],
                       "type": null,
-                      "udid": "123000456000"
+                      "udid": "00005e005301"
                     }
                   }
                 ],
@@ -8429,10 +8427,10 @@
                             "description": "Event-specific parameters",
                             "example": {
                               "coalescence": 20,
-                              "coalescence_group": "test_123000456000",
+                              "coalescence_group": "test_00005e005301",
                               "duration": 2000,
                               "style": "info",
-                              "text": "test - 123000456000 - /Root/Lv 1/",
+                              "text": "Pallet 1 - 00005e005301 - /Root/Lv 1/",
                               "title": "Example"
                             },
                             "type": "object"
@@ -8457,12 +8455,12 @@
                       },
                       "map_uuid": {
                         "description": "UUID of the map where the alert was triggered",
-                        "example": "c1d8f3a7b5e903d2c6f4a108b9e7d5c2",
+                        "example": "00112233445566778899aabbccddeeff",
                         "type": "string"
                       },
                       "timestamp": {
                         "description": "Time when the alert was triggered (epoch milliseconds)",
-                        "example": 1745596370276,
+                        "example": 1768467600000,
                         "format": "int64",
                         "type": "integer"
                       },
@@ -8471,7 +8469,7 @@
                           "data": {
                             "description": "Custom user data",
                             "example": {
-                              "rand_num": 77.63089824215605
+                              "rand_num": 100
                             },
                             "type": "object"
                           },
@@ -8487,12 +8485,12 @@
                           },
                           "external_id": {
                             "description": "External identifier for the user",
-                            "example": "test",
+                            "example": "EXT-001",
                             "type": "string"
                           },
                           "name": {
                             "description": "User name",
-                            "example": "test",
+                            "example": "Pallet 1",
                             "type": "string"
                           },
                           "tags": {
@@ -8509,7 +8507,7 @@
                           },
                           "udid": {
                             "description": "Unique device identifier",
-                            "example": "123000456000",
+                            "example": "00005e005301",
                             "type": "string"
                           }
                         },
@@ -8604,7 +8602,7 @@
             }
           },
           {
-            "description": "Current-position semantics (WP-127). When true, every filter (timestampFrom, timestampTo, mapUuids, queryString, key) is applied to each tag's CURRENT position and the answer comes from the per-namespace latest-position index in milliseconds, independent of the history size. Differs from the default for filters that select past documents: a map filter returns the tags currently on the map, not the tags whose last position on that map lies anywhere in the window. Served only when the platform switch is on and the namespace's index is complete; otherwise the default aggregation answers (see the X-Last-Positions-Source response header). Never an error.",
+            "description": "When true, every filter (timestampFrom, timestampTo, mapUuids, queryString, key) is applied to each tag's CURRENT position, and the answer is fast however long the history is. Differs from the default for filters that select past documents: a map filter returns the tags currently on the map, not the tags whose last position on that map lies anywhere in the window. Where the current positions are not available, the default answer is given, never an error; the response header X-Last-Positions-Source says which of the two it is.",
             "in": "query",
             "name": "current",
             "schema": {
@@ -8620,30 +8618,30 @@
                 "example": [
                   {
                     "color": "#cde201",
-                    "dateChanged": 1746215757713,
-                    "dateCreated": 1744620101741,
+                    "dateChanged": 1768204800000,
+                    "dateCreated": 1767600000000,
                     "location": {
-                      "lat": 48.882767757284626,
-                      "lon": 2.3131810609468655
+                      "lat": 0.001,
+                      "lon": 0.002
                     },
-                    "map_uuid": "c1d8f3a7b5e903d2c6f4a108b9e7d5c2",
+                    "map_uuid": "00112233445566778899aabbccddeeff",
                     "model": "default",
                     "origin": 0,
                     "path": "/Root/Lv 1/",
-                    "timestamp": 1746637564953,
+                    "timestamp": 1768467600000,
                     "user": {
                       "data": {
                         "rand_num": 100
                       },
-                      "external_id": "test",
-                      "name": "test",
+                      "external_id": "EXT-001",
+                      "name": "Pallet 1",
                       "tags": [],
-                      "udid": "123000456000"
+                      "udid": "00005e005301"
                     },
                     "zone": {
                       "color": "#0000ff",
-                      "id": 1744365018,
-                      "name": "Test",
+                      "id": 101,
+                      "name": "Zone A",
                       "tags": []
                     }
                   }
@@ -8659,7 +8657,7 @@
             "description": "Last positions of assets",
             "headers": {
               "X-Last-Positions-Source": {
-                "description": "Which source produced the array — `latest` (per-namespace latest-position index) or `aggregation` (history aggregation, today's path)",
+                "description": "Where the positions come from — `latest` (the current positions) or `aggregation` (looked up in the history)",
                 "schema": {
                   "enum": [
                     "latest",
@@ -8747,30 +8745,30 @@
                 "example": [
                   {
                     "color": "#cde201",
-                    "dateChanged": 1746215757713,
-                    "dateCreated": 1744620101741,
+                    "dateChanged": 1768204800000,
+                    "dateCreated": 1767600000000,
                     "location": {
-                      "lat": 48.882767757284626,
-                      "lon": 2.3131810609468655
+                      "lat": 0.001,
+                      "lon": 0.002
                     },
-                    "map_uuid": "c1d8f3a7b5e903d2c6f4a108b9e7d5c2",
+                    "map_uuid": "00112233445566778899aabbccddeeff",
                     "model": "default",
                     "origin": 0,
                     "path": "/Root/Lv 1/",
-                    "timestamp": 1746637564953,
+                    "timestamp": 1768467600000,
                     "user": {
                       "data": {
                         "rand_num": 100
                       },
-                      "external_id": "test",
-                      "name": "test",
+                      "external_id": "EXT-001",
+                      "name": "Pallet 1",
                       "tags": [],
-                      "udid": "123000456000"
+                      "udid": "00005e005301"
                     },
                     "zone": {
                       "color": "#0000ff",
-                      "id": 1744365018,
-                      "name": "Test",
+                      "id": 101,
+                      "name": "Zone A",
                       "tags": []
                     }
                   }
@@ -8843,7 +8841,7 @@
                     "filter": [
                       {
                         "term": {
-                          "user.udid": "123000456000"
+                          "user.udid": "00005e005301"
                         }
                       }
                     ],
@@ -8851,8 +8849,8 @@
                       {
                         "range": {
                           "timestamp": {
-                            "gte": "1718983010000",
-                            "lte": "1719069410000"
+                            "gte": 1768435200000,
+                            "lte": 1768521600000
                           }
                         }
                       }
@@ -8976,24 +8974,24 @@
                 "example": [
                   {
                     "color": "#0000ff",
-                    "id": 1744365018,
-                    "name": "Test",
+                    "id": 101,
+                    "name": "Zone A",
                     "tags": [],
-                    "timestamp": 1745853300000
+                    "timestamp": 1768467600000
                   },
                   {
                     "color": null,
                     "id": 0,
                     "name": "OUTSIDE_ALL_ZONES",
                     "tags": null,
-                    "timestamp": 1745854200000
+                    "timestamp": 1768468500000
                   },
                   {
                     "color": null,
                     "id": 0,
                     "name": "OUTSIDE_ALL_ZONES",
                     "tags": null,
-                    "timestamp": 1745855100000
+                    "timestamp": 1768469400000
                   }
                 ],
                 "schema": {
@@ -9007,12 +9005,12 @@
                       },
                       "id": {
                         "description": "Zone ID",
-                        "example": 1744365018,
+                        "example": 101,
                         "type": "integer"
                       },
                       "name": {
                         "description": "Zone name",
-                        "example": "Test",
+                        "example": "Zone A",
                         "type": "string"
                       },
                       "tags": {
@@ -9025,7 +9023,7 @@
                       },
                       "timestamp": {
                         "description": "Time interval start (epoch milliseconds)",
-                        "example": 1745853300000,
+                        "example": 1768467600000,
                         "format": "int64",
                         "type": "integer"
                       }
@@ -9064,7 +9062,7 @@
     },
     "/esl/config/pdi-event-tracking": {
       "get": {
-        "description": "Returns the current PDI event tracking configuration from the ESL Synchronizer. Returns 404 if PDI event tracking is not enabled on the synchronizer.",
+        "description": "The configuration of the event tracking.",
         "responses": {
           "200": {
             "content": {
@@ -9079,16 +9077,16 @@
                 }
               }
             },
-            "description": "Current PDI event tracking configuration"
+            "description": "The configuration"
           },
           "404": {
-            "description": "PDI event tracking not enabled on the ESL Synchronizer"
+            "description": "The service does not have this configuration"
           },
           "502": {
-            "description": "ESL Synchronizer is unreachable"
+            "description": "The service cannot be reached"
           },
           "503": {
-            "description": "ESL Synchronizer URL not configured"
+            "description": "The service is not set up"
           }
         },
         "security": [
@@ -9105,7 +9103,7 @@
         ]
       },
       "put": {
-        "description": "Updates the PDI event tracking configuration on the ESL Synchronizer at runtime (without service restart). All fields are required.",
+        "description": "All fields are required.",
         "requestBody": {
           "content": {
             "application/json": {
@@ -9136,13 +9134,13 @@
             "description": "Validation error (invalid timeout format, negative max_retries, missing fields, etc.)"
           },
           "404": {
-            "description": "PDI event tracking not enabled on the ESL Synchronizer"
+            "description": "The service does not have this configuration"
           },
           "502": {
-            "description": "ESL Synchronizer is unreachable"
+            "description": "The service cannot be reached"
           },
           "503": {
-            "description": "ESL Synchronizer URL not configured"
+            "description": "The service is not set up"
           }
         },
         "security": [
@@ -9531,7 +9529,7 @@
                 "properties": {
                   "applicationId": {
                     "description": "ID of the application this mapping profile belongs to",
-                    "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+                    "example": "0123456789abcdef0123456789abcdef01234567",
                     "type": "string"
                   },
                   "description": {
@@ -9792,7 +9790,7 @@
                 "properties": {
                   "applicationId": {
                     "description": "ID of the application this mapping profile belongs to",
-                    "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+                    "example": "0123456789abcdef0123456789abcdef01234567",
                     "type": "string"
                   },
                   "description": {
@@ -9978,7 +9976,7 @@
                 "properties": {
                   "applicationId": {
                     "description": "ID of the application this mapping profile belongs to",
-                    "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+                    "example": "0123456789abcdef0123456789abcdef01234567",
                     "type": "string"
                   },
                   "description": {
@@ -10171,7 +10169,7 @@
                 "properties": {
                   "applicationId": {
                     "description": "ID of the application this mapping profile belongs to",
-                    "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+                    "example": "0123456789abcdef0123456789abcdef01234567",
                     "type": "string"
                   },
                   "description": {
@@ -10375,7 +10373,7 @@
               "schema": {
                 "properties": {
                   "debugMode": {
-                    "description": "If \"true\", skips posting to third-party APIs and database writes",
+                    "description": "If \"true\", this is a trial. The file is read, nothing is stored or sent on",
                     "enum": [
                       "true",
                       "false"
@@ -10460,7 +10458,7 @@
     },
     "/health": {
       "get": {
-        "description": "Checks the health of the API and its connection to MongoDB.",
+        "description": "Says whether the API is up and has its database.",
         "responses": {
           "200": {
             "content": {
@@ -10470,7 +10468,7 @@
                 }
               }
             },
-            "description": "API is healthy and connected to MongoDB"
+            "description": "The API is up and has its database"
           },
           "503": {
             "content": {
@@ -10511,13 +10509,13 @@
         ],
         "responses": {
           "200": {
-            "description": "Current config"
+            "description": "The configuration"
           },
           "404": {
-            "description": "Service has no config concept"
+            "description": "The service does not have this configuration"
           }
         },
-        "summary": "Pull the current ESL config (V2S-signed; ESL only)",
+        "summary": "Read the configuration, as a service",
         "tags": [
           "Internal Service Auth"
         ]
@@ -10525,7 +10523,7 @@
     },
     "/internal/{service}/{namespace}/register": {
       "post": {
-        "description": "The remote service calls this on startup, on address change, and every ~60s (heartbeat). Validates the callbackUrl (R1 SSRF firebreak), records it per-instance (TTL'd), and returns the current ESL config (pull-on-register reconciliation). MULTIPLE instances may be live per (namespace, service) — e.g. two sites sharing a namespace; pushes fan out to all of them. Identity comes from the optional `instance_id` body field (stable per box — hostname or persisted UUID, `[A-Za-z0-9._-]{1,64}`); when omitted, a hash of (callbackUrl, source IP) is used, which collapses instances behind the same NAT egress — send instance_id to avoid that. callbackUrl may be OMITTED for NAT'd deployments (service can reach rtls-api, reverse impossible) — the registration is then pull-only; liveness and config-pull-on-heartbeat work identically, only the push channel (config-push, device commands) is absent.",
+        "description": "For services of the platform.",
         "parameters": [
           {
             "in": "path",
@@ -10550,16 +10548,16 @@
         ],
         "responses": {
           "200": {
-            "description": "Registered (ESL response includes current config; `mode` = push | pull-only)"
+            "description": "Registered"
           },
           "400": {
-            "description": "Malformed or SSRF-rejected callbackUrl"
+            "description": "The request is not valid"
           },
           "401": {
-            "description": "Bad/missing signature"
+            "description": "Not authorized"
           }
         },
-        "summary": "Register/refresh a remote service instance's callbackUrl (V2S-signed)",
+        "summary": "Register a service",
         "tags": [
           "Internal Service Auth"
         ]
@@ -10567,7 +10565,7 @@
     },
     "/notifications/{namespace}": {
       "get": {
-        "description": "Returns the authenticated caller's inbox items for the namespace (server-scoped to {app_namespace, user_id=req.user.sub}, §17/H2). Bare array + X-Total-Count header (house style); facet counts come from the separate /facets call.",
+        "description": "Returns the authenticated caller's inbox items for the namespace (their own only) as a bare array, with the total in the header X-Total-Count. The counts for the filters come from /facets.",
         "parameters": [
           {
             "in": "path",
@@ -10578,7 +10576,7 @@
             }
           },
           {
-            "description": "Full-text / phrase / field-scoped search (§14.2).",
+            "description": "Search for words, a phrase or a field.",
             "in": "query",
             "name": "q",
             "schema": {
@@ -10679,7 +10677,7 @@
     },
     "/notifications/{namespace}/bulk": {
       "post": {
-        "description": "Body { ids | thread_key | filter, action } → { affected }. G1 actions: read | acknowledge | archive (undo is G5). The H2 isolation filter applies to every targeted id (no cross-user/namespace reach).",
+        "description": "Body { ids | thread_key | filter, action } → { affected }. Actions: read, acknowledge, archive, delete, pin, mute, snooze (with snooze_until). Only the caller's own items are changed. /bulk/undo takes it back.",
         "parameters": [
           {
             "in": "path",
@@ -10707,8 +10705,7 @@
             "description": "Bulk result."
           },
           "400": {
-            "description": "Missing ids|thread_key|filter",
-            "or unsupported action.": null
+            "description": "Missing ids|thread_key|filter, or an action that does not exist."
           }
         },
         "security": [
@@ -10719,7 +10716,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Bulk action over selection / thread / search (§14.4)",
+        "summary": "One action on a selection of items, a thread or the result of a search",
         "tags": [
           "Notifications"
         ]
@@ -10727,7 +10724,7 @@
     },
     "/notifications/{namespace}/bulk/undo": {
       "post": {
-        "description": "Body undo_token (short-lived). Restores the snapshot; token is owner-bound (H2).",
+        "description": "Body undo_token, from the answer of the bulk action; valid for a short time, for the same user.",
         "parameters": [
           {
             "in": "path",
@@ -10743,7 +10740,7 @@
             "description": "{ restored } count."
           },
           "404": {
-            "description": "Token unknown/expired or not the caller's."
+            "description": "The token is unknown or has expired."
           }
         },
         "security": [
@@ -10754,7 +10751,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Undo a bulk action (§14.4)",
+        "summary": "Undo a bulk action",
         "tags": [
           "Notifications"
         ]
@@ -10781,7 +10778,7 @@
                 }
               }
             },
-            "description": "The caller's policy (D17 defaults if none set)."
+            "description": "The caller's policy, or the default one."
           }
         },
         "security": [
@@ -10792,7 +10789,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get the caller's retention policy (§6.12)",
+        "summary": "Get how long the caller's items are kept",
         "tags": [
           "Notifications"
         ]
@@ -10826,7 +10823,7 @@
                 }
               }
             },
-            "description": "The saved policy (clamped to the tenant cap)."
+            "description": "The saved policy; never longer than the namespace allows."
           }
         },
         "security": [
@@ -10837,7 +10834,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Set the caller's retention policy, clamped to the tenant cap (§6.12 / §6.5)",
+        "summary": "Set how long the caller's items are kept",
         "tags": [
           "Notifications"
         ]
@@ -10867,7 +10864,7 @@
                 }
               }
             },
-            "description": "A bare array of channel connections (secrets never returned, §17/H4)."
+            "description": "A bare array of channel connections, without their secrets."
           }
         },
         "security": [
@@ -10878,7 +10875,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "List the caller's channel connections (§6.3)",
+        "summary": "List the caller's channel connections",
         "tags": [
           "Notifications"
         ]
@@ -10903,11 +10900,10 @@
                 }
               }
             },
-            "description": "The created connection (secrets redacted to a fingerprint)."
+            "description": "The created connection, with a fingerprint in the place of a secret."
           },
           "400": {
-            "description": "Invalid channel",
-            "or an SSRF-blocked outbound URL.": null
+            "description": "The channel or its address is not allowed."
           }
         },
         "security": [
@@ -10918,7 +10914,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Create a channel connection (§6.3). Secrets encrypted at rest (H4); outbound URLs pass the SSRF guard (C1).",
+        "summary": "Create a channel connection",
         "tags": [
           "Notifications"
         ]
@@ -10949,7 +10945,7 @@
             "description": "Deleted."
           },
           "404": {
-            "description": "Not found / not the caller's connection (H2)."
+            "description": "Not found or not the caller's connection."
           }
         },
         "security": [
@@ -10960,7 +10956,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Delete a channel connection (§6.3)",
+        "summary": "Delete a channel connection",
         "tags": [
           "Notifications"
         ]
@@ -10993,10 +10989,10 @@
                 }
               }
             },
-            "description": "The channel connection (secrets redacted, §17/H4)."
+            "description": "The channel connection, without its secrets."
           },
           "404": {
-            "description": "Not found / not the caller's connection (H2)."
+            "description": "Not found or not the caller's connection."
           }
         },
         "security": [
@@ -11007,7 +11003,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get one channel connection (secrets never returned, §17/H4)",
+        "summary": "Get one channel connection",
         "tags": [
           "Notifications"
         ]
@@ -11038,13 +11034,13 @@
             "description": "Test delivered; connection set verified."
           },
           "404": {
-            "description": "Not found / not the caller's connection (H2)."
+            "description": "Not found or not the caller's connection."
           },
           "422": {
-            "description": "Test not delivered (skipped/failed); connection left unverified."
+            "description": "The test message was not delivered; the connection stays unverified."
           },
           "503": {
-            "description": "Channel router unavailable."
+            "description": "Messages cannot be sent right now."
           }
         },
         "security": [
@@ -11055,7 +11051,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Send a test message and set verified (§6.3). Outbound URLs pass the SSRF guard (§17/C1).",
+        "summary": "Send a test message; when it arrives, the connection is verified",
         "tags": [
           "Notifications"
         ]
@@ -11063,7 +11059,7 @@
     },
     "/notifications/{namespace}/export": {
       "get": {
-        "description": "format=csv|json plus the same list filters. Scoped to the caller's own items (H2/M3), bounded by a hard row cap.",
+        "description": "format=csv|json plus the same list filters. Only the caller's own items, up to a fixed number of rows.",
         "parameters": [
           {
             "in": "path",
@@ -11098,7 +11094,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Export the caller's items as CSV or JSON (§14.3, M3-scoped)",
+        "summary": "Export the caller's items as CSV or JSON",
         "tags": [
           "Notifications"
         ]
@@ -11106,7 +11102,7 @@
     },
     "/notifications/{namespace}/facets": {
       "get": {
-        "description": "Counts per kind / severity / zone / channel / state for the same q+filters the list endpoint uses, so the UI can show 'Critical (3)' before clicking. Keeps the list contract envelope-free.",
+        "description": "Counts per kind / severity / zone / channel / state for the same query and filters as the list, to show 'Critical (3)' beside a filter.",
         "parameters": [
           {
             "in": "path",
@@ -11145,7 +11141,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Per-facet live counts for the current query (§14.4)",
+        "summary": "Counts for the filters, for the current query",
         "tags": [
           "Notifications"
         ]
@@ -11178,7 +11174,7 @@
             "description": "A bare array of recipient mappings."
           },
           "403": {
-            "description": "Missing manage_api_keys role."
+            "description": "The role manage_api_keys is missing."
           }
         },
         "security": [
@@ -11189,7 +11185,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "List admin recipient mappings (admin, role-gated, §6.9)",
+        "summary": "List who gets which alerts (for administrators)",
         "tags": [
           "Notifications"
         ]
@@ -11223,13 +11219,13 @@
                 }
               }
             },
-            "description": "The created mapping (with a server-assigned id)."
+            "description": "The created mapping, with its id."
           },
           "400": {
             "description": "Invalid match/recipients/channels."
           },
           "403": {
-            "description": "Missing manage_api_keys role."
+            "description": "The role manage_api_keys is missing."
           }
         },
         "security": [
@@ -11240,7 +11236,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Create an admin recipient mapping (admin, role-gated, §6.9)",
+        "summary": "Create a recipient mapping (for administrators)",
         "tags": [
           "Notifications"
         ]
@@ -11271,7 +11267,7 @@
             "description": "Deleted."
           },
           "403": {
-            "description": "Missing manage_api_keys role."
+            "description": "The role manage_api_keys is missing."
           },
           "404": {
             "description": "Not found."
@@ -11285,7 +11281,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Delete an admin recipient mapping (admin, role-gated, §6.9)",
+        "summary": "Delete a recipient mapping (for administrators)",
         "tags": [
           "Notifications"
         ]
@@ -11321,7 +11317,7 @@
             "description": "The mapping."
           },
           "403": {
-            "description": "Missing manage_api_keys role."
+            "description": "The role manage_api_keys is missing."
           },
           "404": {
             "description": "Not found."
@@ -11335,7 +11331,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get one admin recipient mapping (admin, role-gated, §6.9)",
+        "summary": "Get one recipient mapping (for administrators)",
         "tags": [
           "Notifications"
         ]
@@ -11371,7 +11367,7 @@
             "description": "The updated mapping."
           },
           "403": {
-            "description": "Missing manage_api_keys role."
+            "description": "The role manage_api_keys is missing."
           },
           "404": {
             "description": "Not found."
@@ -11385,7 +11381,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Update an admin recipient mapping (admin, role-gated, §6.9)",
+        "summary": "Update a recipient mapping (for administrators)",
         "tags": [
           "Notifications"
         ]
@@ -11426,7 +11422,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "List the caller's forwarding rules (§6.4)",
+        "summary": "List the caller's forwarding rules",
         "tags": [
           "Notifications"
         ]
@@ -11475,7 +11471,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Create a forwarding rule (§6.4)",
+        "summary": "Create a forwarding rule",
         "tags": [
           "Notifications"
         ]
@@ -11506,7 +11502,7 @@
             "description": "Deleted."
           },
           "404": {
-            "description": "Not found / not the caller's rule (H2)."
+            "description": "Not found or not the caller's rule."
           }
         },
         "security": [
@@ -11517,7 +11513,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Delete a forwarding rule (§6.4)",
+        "summary": "Delete a forwarding rule",
         "tags": [
           "Notifications"
         ]
@@ -11553,7 +11549,7 @@
             "description": "The forwarding rule."
           },
           "404": {
-            "description": "Not found / not the caller's rule (H2)."
+            "description": "Not found or not the caller's rule."
           }
         },
         "security": [
@@ -11564,7 +11560,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get one forwarding rule (§6.4)",
+        "summary": "Get one forwarding rule",
         "tags": [
           "Notifications"
         ]
@@ -11603,7 +11599,7 @@
             "description": "Invalid match/channels/throttle."
           },
           "404": {
-            "description": "Not found / not the caller's rule (H2)."
+            "description": "Not found or not the caller's rule."
           }
         },
         "security": [
@@ -11614,7 +11610,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Update a forwarding rule (§6.4)",
+        "summary": "Update a forwarding rule",
         "tags": [
           "Notifications"
         ]
@@ -11655,7 +11651,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "List the caller's saved smart views (§6.11)",
+        "summary": "List the caller's saved views",
         "tags": [
           "Notifications"
         ]
@@ -11703,7 +11699,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Create a saved smart view (§6.11)",
+        "summary": "Create a saved view",
         "tags": [
           "Notifications"
         ]
@@ -11734,7 +11730,7 @@
             "description": "Deleted."
           },
           "404": {
-            "description": "Not found / not the caller's view (H2)."
+            "description": "Not found or not the caller's view."
           }
         },
         "security": [
@@ -11745,7 +11741,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Delete a saved smart view (§6.11)",
+        "summary": "Delete a saved view",
         "tags": [
           "Notifications"
         ]
@@ -11781,7 +11777,7 @@
             "description": "The saved view."
           },
           "404": {
-            "description": "Not found / not the caller's view (H2)."
+            "description": "Not found or not the caller's view."
           }
         },
         "security": [
@@ -11792,7 +11788,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get one saved smart view (§6.11)",
+        "summary": "Get one saved view",
         "tags": [
           "Notifications"
         ]
@@ -11800,7 +11796,7 @@
     },
     "/notifications/{namespace}/send": {
       "post": {
-        "description": "Requires the send_notifications role for cross-user targets (§17/C2). The server stamps source/source_ref from the authenticated principal — client-supplied values are ignored. Returns **201 with a bare array** of the created per-recipient item(s) (one event fans out to one item per resolved recipient) — not a single object.",
+        "description": "Other users than the caller need the role send_notifications. The server sets source and source_ref; values that are sent along are ignored. Returns **201 with a bare array** of the created items, one for each recipient — not a single object.",
         "parameters": [
           {
             "in": "path",
@@ -11839,11 +11835,10 @@
             "description": "Invalid body / too many recipients / no resolvable user recipients."
           },
           "403": {
-            "description": "Missing send_notifications role for a cross-user / critical / system send (§17/C2)."
+            "description": "The role send_notifications is missing, for other users than the caller or a critical notification."
           },
           "429": {
-            "description": "Per-(user",
-            "namespace) send rate limit exceeded (§17/M1).": null
+            "description": "Too many notifications sent in a short time."
           }
         },
         "security": [
@@ -11854,7 +11849,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Create/send a notification (agents/operators, §13.1)",
+        "summary": "Send a notification",
         "tags": [
           "Notifications"
         ]
@@ -11862,7 +11857,7 @@
     },
     "/notifications/{namespace}/stream": {
       "get": {
-        "description": "Server-Sent Events stream scoped to the authenticated caller. Named events: `open` (handshake), `item` (a new inbox item arrived), `state` (a state change), `unread_count` (badge counts changed). EventSource clients pass the credential as `?token=<jwt>` or `?api_key=<key>` (copied to the auth header server-side). Cross-instance fan-out via Redis pub/sub.",
+        "description": "Server-Sent Events stream scoped to the authenticated caller. Named events: `open` (handshake), `item` (a new inbox item arrived), `state` (a state change), `unread_count` (badge counts changed). EventSource clients pass the credential as `?token=<jwt>` or `?api_key=<key>` in the address.",
         "parameters": [
           {
             "in": "path",
@@ -11912,7 +11907,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "SSE live inbox push (per-caller, 20s heartbeat, §13.4)",
+        "summary": "The inbox live, as Server-Sent Events (a sign of life every 20 s)",
         "tags": [
           "Notifications"
         ]
@@ -11920,7 +11915,7 @@
     },
     "/notifications/{namespace}/tenant-config": {
       "get": {
-        "description": "Requires the manage_api_keys role. Secrets are write-only — returns fingerprint/last-4 only, never the material (§17/H4).",
+        "description": "Requires the role manage_api_keys. Secrets are never returned, only a fingerprint of them.",
         "parameters": [
           {
             "in": "path",
@@ -11933,10 +11928,10 @@
         ],
         "responses": {
           "200": {
-            "description": "The tenant config with all secret fields redacted to a fingerprint (§17/H4)."
+            "description": "The settings with a fingerprint in the place of each secret."
           },
           "403": {
-            "description": "Missing manage_api_keys role."
+            "description": "The role manage_api_keys is missing."
           }
         },
         "security": [
@@ -11947,7 +11942,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get per-tenant provider config (admin, role-gated)",
+        "summary": "Get the channel settings of the namespace (for its administrators)",
         "tags": [
           "Notifications"
         ]
@@ -11965,11 +11960,10 @@
         ],
         "responses": {
           "200": {
-            "description": "The saved config",
-            "secrets redacted.": null
+            "description": "The saved settings without their secrets."
           },
           "403": {
-            "description": "Missing manage_api_keys role."
+            "description": "The role manage_api_keys is missing."
           }
         },
         "security": [
@@ -11980,7 +11974,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Set per-tenant provider config (admin, role-gated). Secrets encrypted at rest; omitting a secret keeps the existing one (H4).",
+        "summary": "Set the channel settings of the namespace (for its administrators). A secret that is left out stays as it is.",
         "tags": [
           "Notifications"
         ]
@@ -12064,7 +12058,7 @@
             "description": "The inbox item."
           },
           "404": {
-            "description": "Not found / not the caller's item (H2)."
+            "description": "Not found or not the caller's item."
           }
         },
         "security": [
@@ -12075,13 +12069,13 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "One inbox item (ownership-checked)",
+        "summary": "One of the caller's inbox items",
         "tags": [
           "Notifications"
         ]
       },
       "patch": {
-        "description": "Body sets mission.status to open, in_progress, or done. Ownership-checked (H2).",
+        "description": "Body sets mission.status to open, in_progress, or done.",
         "parameters": [
           {
             "in": "path",
@@ -12115,7 +12109,7 @@
             "description": "Invalid mission.status."
           },
           "404": {
-            "description": "Not found / not the caller's item (H2)."
+            "description": "Not found or not the caller's item."
           },
           "409": {
             "description": "Item is not a mission."
@@ -12129,7 +12123,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Update mission status (D6) — 409 if kind != mission",
+        "summary": "Update the status of a mission",
         "tags": [
           "Notifications"
         ]
@@ -12167,7 +12161,7 @@
             "description": "The updated item."
           },
           "404": {
-            "description": "Not found / not the caller's item (H2)."
+            "description": "Not found or not the caller's item."
           },
           "409": {
             "description": "Item is not actionable (kind ∉ alert|mission)."
@@ -12219,7 +12213,7 @@
             "description": "The updated item."
           },
           "404": {
-            "description": "Not found / not the caller's item (H2)."
+            "description": "Not found or not the caller's item."
           }
         },
         "security": [
@@ -12238,7 +12232,7 @@
     },
     "/notifications/{namespace}/{id}/mute": {
       "post": {
-        "description": "Body until (epoch-ms, or null for indefinite). Stamps muted on the thread's items + suppresses future ones.",
+        "description": "Body until (epoch-ms, or null for indefinite). The items of the thread are muted, and so are those to come.",
         "parameters": [
           {
             "in": "path",
@@ -12262,7 +12256,7 @@
             "description": "{ muted, thread_key, until }."
           },
           "404": {
-            "description": "Not found / not the caller's item (H2)."
+            "description": "Not found or not the caller's item."
           }
         },
         "security": [
@@ -12273,7 +12267,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Mute the item's thread (writes the §6.8a mute registry)",
+        "summary": "Mute the thread of an item",
         "tags": [
           "Notifications"
         ]
@@ -12281,7 +12275,7 @@
     },
     "/notifications/{namespace}/{id}/pin": {
       "post": {
-        "description": "Body pinned (default true). Idempotent; ownership-checked (H2).",
+        "description": "Body pinned (default true).",
         "parameters": [
           {
             "in": "path",
@@ -12305,7 +12299,7 @@
             "description": "The updated item."
           },
           "404": {
-            "description": "Not found / not the caller's item (H2)."
+            "description": "Not found or not the caller's item."
           }
         },
         "security": [
@@ -12316,7 +12310,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Pin/unpin an item (sorts on top, exempt from auto-cleanup, §14.3)",
+        "summary": "Pin or unpin an item (it stays on top and is never cleaned up)",
         "tags": [
           "Notifications"
         ]
@@ -12354,7 +12348,7 @@
             "description": "The updated item."
           },
           "404": {
-            "description": "Not found / not the caller's item (H2)."
+            "description": "Not found or not the caller's item."
           }
         },
         "security": [
@@ -12365,7 +12359,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Mark an item read (idempotent, ownership-checked)",
+        "summary": "Mark an item read",
         "tags": [
           "Notifications"
         ]
@@ -12400,7 +12394,7 @@
             "description": "Missing/invalid until."
           },
           "404": {
-            "description": "Not found / not the caller's item (H2)."
+            "description": "Not found or not the caller's item."
           }
         },
         "security": [
@@ -12444,11 +12438,11 @@
             "application/json": {
               "example": {
                 "data": {},
-                "lat": 48.88282,
-                "lon": 2.3132,
-                "map_uuid": "c1d8f3a7b5e903d2c6f4a108b9e7d5c2",
-                "user_name": "test",
-                "user_udid": "123000456000"
+                "lat": 0.001,
+                "lon": 0.002,
+                "map_uuid": "00112233445566778899aabbccddeeff",
+                "user_name": "Pallet 1",
+                "user_udid": "00005e005301"
               },
               "schema": {
                 "properties": {
@@ -12499,7 +12493,7 @@
             "description": "Unauthorized - invalid or missing authentication"
           },
           "413": {
-            "description": "Body larger than the publisher body limit (8 MB by default)"
+            "description": "The body is too large (8 MB by default)"
           },
           "415": {
             "description": "Content-Encoding is not supported (send the JSON body uncompressed)"
@@ -12508,7 +12502,7 @@
             "description": "Internal server error"
           },
           "503": {
-            "description": "Service temporarily unavailable - Redis error (the position was not published)"
+            "description": "Service temporarily unavailable (the position was not published)"
           }
         },
         "security": [
@@ -12558,7 +12552,7 @@
                   },
                   "defaultSelectedModels": [
                     "default",
-                    "outil"
+                    "tool"
                   ],
                   "lastPositions": {
                     "defaultSearchInterval": 43200
@@ -12570,8 +12564,8 @@
                   "map": {
                     "rotation": 34,
                     "rotationPerVenue": {
-                      "11404": 34,
-                      "11405": 38
+                      "1001": 34,
+                      "1002": 38
                     }
                   },
                   "positionsExpirationPeriod": 604800
@@ -12851,7 +12845,7 @@
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "demo",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -12896,7 +12890,7 @@
                   },
                   "endNodeId": {
                     "description": "(Deprecated) Destination node ID - use 'end' instead",
-                    "example": "1757167128",
+                    "example": "2002",
                     "type": "string"
                   },
                   "start": {
@@ -12929,7 +12923,7 @@
                   },
                   "startNodeId": {
                     "description": "(Deprecated) Starting node ID - use 'start' instead",
-                    "example": "1757114005",
+                    "example": "2001",
                     "type": "string"
                   },
                   "useClosestNode": {
@@ -12939,7 +12933,7 @@
                   },
                   "venueId": {
                     "description": "REQUIRED - Venue ID for loading venue-specific navigation data (must be in request body)",
-                    "example": "35200",
+                    "example": "1001",
                     "oneOf": [
                       {
                         "type": "string"
@@ -12985,9 +12979,9 @@
                         },
                         "node_ids": {
                           "example": [
-                            1757156887,
-                            1757157023,
-                            1757241092
+                            2001,
+                            2002,
+                            2003
                           ],
                           "items": {
                             "type": "number"
@@ -13042,7 +13036,7 @@
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "demo",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -13052,7 +13046,7 @@
           },
           {
             "description": "Current location node ID",
-            "example": 1757243976,
+            "example": 2001,
             "in": "path",
             "name": "nodeId",
             "required": true,
@@ -13197,7 +13191,7 @@
           },
           {
             "description": "Venue ID to analyze",
-            "example": "35200",
+            "example": "1001",
             "in": "query",
             "name": "venueId",
             "required": true,
@@ -13357,7 +13351,7 @@
                       "type": "object"
                     },
                     "namespace": {
-                      "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+                      "example": "0123456789abcdef0123456789abcdef01234567",
                       "type": "string"
                     },
                     "success": {
@@ -13365,7 +13359,7 @@
                       "type": "boolean"
                     },
                     "venueId": {
-                      "example": "35200",
+                      "example": "1001",
                       "type": "string"
                     }
                   },
@@ -13414,7 +13408,7 @@
           },
           {
             "description": "Venue ID to analyze",
-            "example": "35200",
+            "example": "1001",
             "in": "query",
             "name": "venueId",
             "required": true,
@@ -13547,11 +13541,11 @@
     },
     "/spatial/navigate/{namespace}/multi-stop": {
       "post": {
-        "description": "Calculate route visiting multiple stops. Two modes available:\n- **TSP Mode** (optimizeOrder=true, default): Finds optimal order to minimize distance using twoOpt algorithm\n- **Sequential Mode** (optimizeOrder=false): Visits stops in provided order\n\n**Flexible Input Formats:**\n- Accepts both node IDs (strings) and coordinates (objects with lat/lon/level)\n- Coordinates are automatically resolved to nearest navigation nodes\n- Mix of node IDs and coordinates is supported\n\n**Example with coordinates:**\n```json\n{\n  \"start\": {\"lat\": 47.977, \"lon\": 1.850, \"level\": -1, \"name\": \"Start\"},\n  \"stops\": [\n    {\"lat\": 47.976, \"lon\": 1.851, \"level\": 0, \"name\": \"Stop 1\"},\n    {\"lat\": 47.975, \"lon\": 1.852, \"level\": 0, \"name\": \"Stop 2\"}\n  ],\n  \"venueId\": 35200,\n  \"optimizeOrder\": true\n}\n```\n",
+        "description": "Calculate route visiting multiple stops. Two modes available:\n- **TSP Mode** (optimizeOrder=true, default): Finds optimal order to minimize distance using twoOpt algorithm\n- **Sequential Mode** (optimizeOrder=false): Visits stops in provided order\n\n**Flexible Input Formats:**\n- Accepts both node IDs (strings) and coordinates (objects with lat/lon/level)\n- Coordinates are automatically resolved to nearest navigation nodes\n- Mix of node IDs and coordinates is supported\n\n**Example with coordinates:**\n```json\n{\n  \"start\": {\"lat\": 0.001, \"lon\": 0.002, \"level\": -1, \"name\": \"Start\"},\n  \"stops\": [\n    {\"lat\": 0.0015, \"lon\": 0.0025, \"level\": 0, \"name\": \"Stop 1\"},\n    {\"lat\": 0.002, \"lon\": 0.003, \"level\": 0, \"name\": \"Stop 2\"}\n  ],\n  \"venueId\": 1001,\n  \"optimizeOrder\": true\n}\n```\n",
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "demo",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -13600,9 +13594,9 @@
                   "start": {
                     "description": "Starting position (coordinates or node ID). Coordinates will be resolved to nearest node.",
                     "example": {
-                      "lat": 47.977,
+                      "lat": 0.001,
                       "level": -1,
-                      "lon": 1.85,
+                      "lon": 0.002,
                       "name": "Start Point"
                     },
                     "oneOf": [
@@ -13643,7 +13637,7 @@
                   },
                   "startNodeId": {
                     "description": "(Deprecated) Use 'start' instead. Starting node ID.",
-                    "example": "1757114005",
+                    "example": "2001",
                     "type": "string"
                   },
                   "stopNames": {
@@ -13662,15 +13656,15 @@
                     "description": "Array of stops (coordinates or node IDs). Coordinates will be resolved to nearest nodes.",
                     "example": [
                       {
-                        "lat": 47.976,
+                        "lat": 0.0015,
                         "level": 0,
-                        "lon": 1.851,
+                        "lon": 0.0025,
                         "name": "Stop 1"
                       },
                       {
-                        "lat": 47.975,
+                        "lat": 0.002,
                         "level": 0,
-                        "lon": 1.852,
+                        "lon": 0.003,
                         "name": "Stop 2"
                       }
                     ],
@@ -13711,7 +13705,7 @@
                   },
                   "venueId": {
                     "description": "REQUIRED - Venue ID for loading navigation data and resolving coordinates",
-                    "example": "35200",
+                    "example": "1001",
                     "oneOf": [
                       {
                         "type": "string"
@@ -13806,11 +13800,11 @@
                         },
                         "node_ids": {
                           "example": [
-                            1757114005,
-                            1757162199,
-                            1757141466,
-                            1757243971,
-                            1757114005
+                            2001,
+                            2004,
+                            2002,
+                            2003,
+                            2001
                           ],
                           "items": {
                             "type": "number"
@@ -13928,7 +13922,7 @@
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "demo",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -13938,7 +13932,7 @@
           },
           {
             "description": "Starting node ID",
-            "example": 1757114005,
+            "example": 2001,
             "in": "path",
             "name": "nodeId",
             "required": true,
@@ -14102,7 +14096,7 @@
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "demo",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -14150,9 +14144,9 @@
                   "end": {
                     "description": "Destination position (lat/lon/level) or node ID",
                     "example": {
-                      "lat": 48.8576,
+                      "lat": 0.0015,
                       "level": 0,
-                      "lon": 2.3532
+                      "lon": 0.0025
                     },
                     "oneOf": [
                       {
@@ -14185,7 +14179,7 @@
                   },
                   "endNodeId": {
                     "description": "(Deprecated) Destination node ID - use 'end' instead",
-                    "example": "1757167128",
+                    "example": "2002",
                     "type": "string"
                   },
                   "returnToStart": {
@@ -14196,9 +14190,9 @@
                   "start": {
                     "description": "Starting position (lat/lon/level) or node ID",
                     "example": {
-                      "lat": 48.8566,
+                      "lat": 0.001,
                       "level": 0,
-                      "lon": 2.3522
+                      "lon": 0.002
                     },
                     "oneOf": [
                       {
@@ -14231,7 +14225,7 @@
                   },
                   "startNodeId": {
                     "description": "(Deprecated) Starting node ID - use 'start' instead",
-                    "example": "1757114005",
+                    "example": "2001",
                     "type": "string"
                   },
                   "useClosestNode": {
@@ -14241,7 +14235,7 @@
                   },
                   "venueId": {
                     "description": "REQUIRED - Venue ID for loading venue-specific navigation data (must be in request body)",
-                    "example": "35200",
+                    "example": "1001",
                     "oneOf": [
                       {
                         "type": "string"
@@ -14300,8 +14294,8 @@
                           "coordinates": {
                             "description": "GeoJSON format [longitude, latitude]",
                             "example": [
-                              1.8511,
-                              47.9763
+                              0.002,
+                              0.001
                             ],
                             "items": {
                               "type": "number"
@@ -14309,7 +14303,7 @@
                             "type": "array"
                           },
                           "id": {
-                            "example": 1757114005,
+                            "example": 2001,
                             "type": "integer"
                           },
                           "level": {
@@ -14391,7 +14385,7 @@
                 "schema": {
                   "properties": {
                     "details": {
-                      "example": "No path exists between nodes 1757114005 and 1757243908",
+                      "example": "No path exists between nodes 2001 and 2002",
                       "type": "string"
                     },
                     "error": {
@@ -14749,7 +14743,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Nearest POIs sorted by distance"
+            "description": "Nearest POIs sorted by distance. total_pois counts every POI that matches, pois holds `limit` of them"
           },
           "400": {
             "description": "Invalid parameters"
@@ -15166,7 +15160,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Nearest zones sorted by distance"
+            "description": "Nearest zones sorted by distance. total_zones counts every zone that matches, zones holds `limit` of them"
           },
           "400": {
             "description": "Invalid parameters"
@@ -15279,7 +15273,7 @@
             "name": "component",
             "required": true,
             "schema": {
-              "example": "rt_positions_server",
+              "example": "example-component",
               "type": "string"
             }
           }
@@ -15297,7 +15291,7 @@
             "description": "Component is running"
           },
           "500": {
-            "description": "Component is down or Redis is disconnected"
+            "description": "The component is down or cannot be asked"
           }
         },
         "summary": "Check component status",
@@ -15353,7 +15347,7 @@
                     },
                     "macAddress": {
                       "description": "MAC address of the tag",
-                      "example": "102030405060",
+                      "example": "00005e005301",
                       "type": "string"
                     }
                   },
@@ -15455,7 +15449,7 @@
     },
     "/universal-filtering/documentation": {
       "get": {
-        "description": "## Universal Filtering System\n\nThe RTLS API provides a powerful universal filtering system for querying data across multiple endpoints.\n\n### ENDPOINTS THAT SUPPORT UNIVERSAL FILTERING:\n\n#### Asset Endpoints:\n- `GET /assets/{namespace}` - Get all assets with filtering\n- `GET /assets` - Get all assets across namespaces\n- `GET /spatial/assets/{namespace}/nearest-to-point` - Find nearest assets to a point\n- `GET /spatial/assets/{namespace}/nearest-realtime` - Find nearest assets using realtime data\n\n#### Venue/Map/Zone/POI Endpoints:\n- `GET /venues/{namespace}` - List all venues\n- `GET /venues/{namespace}/{venueId}/maps` - Get maps for a venue\n- `GET /venues/{namespace}/{venueId}/zones` - Get zones for a venue (Phase 1)\n- `GET /venues/{namespace}/{venueId}/pois` - Get POIs for a venue (Phase 1)\n- `GET /venues/{namespace}/{venueId}/paths` - Get paths for a venue (Phase 1)\n- `GET /maps/{namespace}/{mapId}/zones` - Get zones directly from map\n- `GET /maps/{namespace}/{mapId}/pois` - Get POIs directly from map\n\n#### Spatial Zone Operations:\n- `GET /spatial/zones/{namespace}/containing-point` - Find zones containing a point\n- `GET /spatial/zones/{namespace}/nearest-to-point` - Find nearest zones to a point\n- `GET /spatial/zones/{namespace}/within-radius` - Find zones within radius\n\n#### Spatial POI Operations:\n- `GET /spatial/pois/{namespace}/nearest-to-point` - Find nearest POIs to a point\n- `GET /spatial/pois/{namespace}/within-radius` - Find POIs within radius\n\n### FILTER FORMAT:\n\n**Pattern**: `field:operator:value`\n\n**All filter parameters are OPTIONAL** - endpoints work without any filters.\n\n### AVAILABLE OPERATORS:\n\n| Operator | Description | Example |\n|----------|-------------|---------|\n| `eq` | Equals (exact match) | `status:eq:active` |\n| `ne` | Not equals | `status:ne:inactive` |\n| `gt` | Greater than | `value:gt:100` |\n| `gte` | Greater than or equal | `value:gte:100` |\n| `lt` | Less than | `value:lt:500` |\n| `lte` | Less than or equal | `value:lte:500` |\n| `contains` | Contains substring (case-insensitive) | `name:contains:sensor` |\n| `starts` | Starts with (case-insensitive) | `name:starts:TAG` |\n| `ends` | Ends with (case-insensitive) | `name:ends:001` |\n| `regex` | Regular expression match | `id:regex:^[A-Z]{3}-[0-9]+` |\n| `in` | Value in list | `tags:in:critical,important` |\n| `nin` | Value not in list | `tags:nin:deprecated,legacy` |\n| `exists` | Field exists | `data.location:exists:true` |\n| `between` | Between two values | `created:between:1704067200000,1735689600000` |\n| `size` | Array/string length | `tags:size:3` |\n| `all` | Array contains all values | `tags:all:monitored,critical` |\n| `elem` | Array contains at least one | `tags:elem:important,urgent` |\n\n### NESTED FIELD ACCESS:\n\nUse dot notation to access nested fields:\n- `data.location:eq:warehouse`\n- `properties.zone.name:contains:Zone-A`\n- `metadata.department.id:in:101,102,103`\n\n### COMBINING MULTIPLE FILTERS:\n\nCombine multiple filters in a single query:\n```\nGET /assets/namespace1?status:eq:active&tags:elem:critical&data.zone:starts:Zone-A\n```\n\n### SORTING (OPTIONAL):\n\n**Format**: `sort=field:order` or `sort=field1:order,field2:order`\n\n**Order**: `asc` (ascending) or `desc` (descending)\n\nExamples:\n- `sort=name:asc` - Sort by name ascending\n- `sort=created:desc,name:asc` - Sort by created date desc, then name asc\n\n### PAGINATION (OPTIONAL):\n\n- `page` - Page number (starts at 1)\n- `limit` - Items per page (max 1000, default 50)\n\nExample: `?page=2&limit=20`\n\n### FIELD SELECTION (OPTIONAL):\n\nSelect specific fields to return:\n- `fields=id,name,status` - Return only these fields\n- `fields=id,name,data.location` - Include nested fields\n\n### COMPLETE EXAMPLES:\n\n1. **Simple filter**:\n   ```\n   GET /assets/namespace1?status:eq:active\n   ```\n\n2. **Multiple filters with sorting**:\n   ```\n   GET /assets/namespace1?status:eq:active&tags:elem:critical&sort=created:desc\n   ```\n\n3. **Pagination with field selection**:\n   ```\n   GET /venues/namespace1?page=2&limit=20&fields=id,name,location\n   ```\n\n4. **Complex query**:\n   ```\n   GET /assets/namespace1?status:eq:active&value:between:100,500&tags:all:critical,monitored&data.zone:regex:^Zone-[A-C]&sort=value:desc,name:asc&fields=id,name,value,tags&page=1&limit=25\n   ```\n\n5. **No filters (get all)**:\n   ```\n   GET /assets/namespace1\n   ```\n",
+        "description": "## Universal Filtering System\n\nThe RTLS API provides a powerful universal filtering system for querying data across multiple endpoints.\n\n### ENDPOINTS THAT SUPPORT UNIVERSAL FILTERING:\n\n#### Asset Endpoints:\n- `GET /assets/{namespace}` - Get all assets with filtering\n- `GET /spatial/assets/{namespace}/nearest-to-point` - Find nearest assets to a point\n- `GET /spatial/assets/{namespace}/nearest-realtime` - Find nearest assets using realtime data\n\n#### Venue/Map/Zone/POI Endpoints:\n- `GET /venues/{namespace}` - List all venues\n- `GET /venues/{namespace}/{venueId}/maps` - Get maps for a venue\n- `GET /venues/{namespace}/{venueId}/zones` - Get zones for a venue\n- `GET /venues/{namespace}/{venueId}/pois` - Get POIs for a venue\n- `GET /venues/{namespace}/{venueId}/paths` - Get paths for a venue\n- `GET /venues/{namespace}/{venueId}/maps/{mapId}/zones` - Get zones for a specific map\n- `GET /venues/{namespace}/{venueId}/maps/{mapId}/pois` - Get POIs for a specific map\n\n#### Spatial Zone Operations:\n- `GET /spatial/zones/{namespace}/containing-point` - Find zones containing a point\n- `GET /spatial/zones/{namespace}/nearest-to-point` - Find nearest zones to a point\n- `GET /spatial/zones/{namespace}/within-radius` - Find zones within radius\n\n#### Spatial POI Operations:\n- `GET /spatial/pois/{namespace}/nearest-to-point` - Find nearest POIs to a point\n- `GET /spatial/pois/{namespace}/within-radius` - Find POIs within radius\n\n### FILTER FORMAT:\n\n**Pattern**: `field:operator:value`\n\n**All filter parameters are OPTIONAL** - endpoints work without any filters.\n\n### AVAILABLE OPERATORS:\n\n| Operator | Description | Example |\n|----------|-------------|---------|\n| `eq` | Equals (exact match) | `status:eq:active` |\n| `ne` | Not equals | `status:ne:inactive` |\n| `gt` | Greater than | `value:gt:100` |\n| `gte` | Greater than or equal | `value:gte:100` |\n| `lt` | Less than | `value:lt:500` |\n| `lte` | Less than or equal | `value:lte:500` |\n| `contains` | Contains substring (case-insensitive) | `name:contains:sensor` |\n| `starts` | Starts with (case-insensitive) | `name:starts:TAG` |\n| `ends` | Ends with (case-insensitive) | `name:ends:001` |\n| `regex` | Regular expression match | `id:regex:^[A-Z]{3}-[0-9]+` |\n| `in` | Value in list | `tags:in:critical,important` |\n| `nin` | Value not in list | `tags:nin:deprecated,legacy` |\n| `exists` | Field exists | `data.location:exists:true` |\n| `between` | Between two values | `created:between:1704067200000,1735689600000` |\n| `size` | Array/string length | `tags:size:3` |\n| `all` | Array contains all values | `tags:all:monitored,critical` |\n| `elem` | Array contains at least one | `tags:elem:important,urgent` |\n\n### NESTED FIELD ACCESS:\n\nUse dot notation to access nested fields:\n- `data.location:eq:warehouse`\n- `properties.zone.name:contains:Zone-A`\n- `metadata.department.id:in:101,102,103`\n\n### COMBINING MULTIPLE FILTERS:\n\nCombine multiple filters in a single query:\n```\nGET /assets/namespace1?status:eq:active&tags:elem:critical&data.zone:starts:Zone-A\n```\n\n### SORTING (OPTIONAL):\n\n**Format**: `sort=field:order` or `sort=field1:order,field2:order`\n\n**Order**: `asc` (ascending) or `desc` (descending)\n\nExamples:\n- `sort=name:asc` - Sort by name ascending\n- `sort=created:desc,name:asc` - Sort by created date desc, then name asc\n\n### PAGINATION (OPTIONAL):\n\n- `page` - Page number (starts at 1)\n- `limit` - Items per page (max 1000, default 50)\n\nExample: `?page=2&limit=20`\n\n### FIELD SELECTION (OPTIONAL):\n\nSelect specific fields to return:\n- `fields=id,name,status` - Return only these fields\n- `fields=id,name,data.location` - Include nested fields\n\n### COMPLETE EXAMPLES:\n\n1. **Simple filter**:\n   ```\n   GET /assets/namespace1?status:eq:active\n   ```\n\n2. **Multiple filters with sorting**:\n   ```\n   GET /assets/namespace1?status:eq:active&tags:elem:critical&sort=created:desc\n   ```\n\n3. **Pagination with field selection**:\n   ```\n   GET /venues/namespace1?page=2&limit=20&fields=id,name,location\n   ```\n\n4. **Complex query**:\n   ```\n   GET /assets/namespace1?status:eq:active&value:between:100,500&tags:all:critical,monitored&data.zone:regex:^Zone-[A-C]&sort=value:desc,name:asc&fields=id,name,value,tags&page=1&limit=25\n   ```\n\n5. **No filters (get all)**:\n   ```\n   GET /assets/namespace1\n   ```\n",
         "responses": {
           "200": {
             "content": {
@@ -15546,11 +15540,11 @@
     },
     "/venues/{namespace}": {
       "get": {
-        "description": "Returns a list of all venues for the specified namespace with comprehensive filtering capabilities.\n\n**UNIVERSAL FILTERING ENABLED:**\nThis endpoint fully supports the universal filtering system with 20+ operators.\n\n**Filter Examples:**\n- `name:contains:Ubudu` - Venues containing \"Ubudu\" in name\n- `location.city:eq:Gidy` - Venues in city Gidy\n- `location.country:icontains:france` - Venues in France (case-insensitive)\n- `metadata.isActive:eq:true` - Only active venues\n- `statistics.zones:gt:10` - More than 10 zones\n- `statistics.floors:includes:1` - Has floor 1\n- `metadata.externalVenueId:eq:35200` - Specific venue ID\n- `metadata.openingHours.week.mon:contains:09:00` - Opens at 9:00 Monday\n- `statistics.zones:between:10,30` - 10-30 zones\n- `name:regex:^Ub` - Names starting with \"Ub\"\n\n**All Supported Operators:**\n- Comparison: `eq`, `ne`, `gt`, `gte`, `lt`, `lte`\n- String: `contains`, `icontains`, `startswith`, `endswith`, `regex`\n- Array: `in`, `nin`, `includes`, `excludes`\n- Range: `between`\n- Boolean: `exists`\n\n**Multiple Filters:** Use `logic=AND` or `logic=OR`\n**Sorting:** Use `sort=field` and `order=asc/desc`\n**Pagination:** Use `limit` and `offset`\n",
+        "description": "Returns a list of all venues for the specified namespace with comprehensive filtering capabilities.\n\n**UNIVERSAL FILTERING ENABLED:**\nThis endpoint fully supports the universal filtering system with 20+ operators.\n\n**Filter Examples:**\n- `name:contains:Example` - Venues containing \"Example\" in name\n- `location.city:eq:Example City` - Venues in city Example City\n- `location.country:icontains:exampleland` - Venues in Exampleland (case-insensitive)\n- `metadata.isActive:eq:true` - Only active venues\n- `statistics.zones:gt:10` - More than 10 zones\n- `statistics.floors:includes:1` - Has floor 1\n- `metadata.externalVenueId:eq:1001` - Specific venue ID\n- `metadata.openingHours.week.mon:contains:09:00` - Opens at 9:00 Monday\n- `statistics.zones:between:10,30` - 10-30 zones\n- `name:regex:^Ex` - Names starting with \"Ex\"\n\n**All Supported Operators:**\n- Comparison: `eq`, `ne`, `gt`, `gte`, `lt`, `lte`\n- String: `contains`, `icontains`, `startswith`, `endswith`, `regex`\n- Array: `in`, `nin`, `includes`, `excludes`\n- Range: `between`\n- Boolean: `exists`\n\n**Multiple Filters:** Use `logic=AND` or `logic=OR`\n**Sorting:** Use `sort=field` and `order=asc/desc`\n**Pagination:** Use `limit` and `offset`\n",
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -15633,19 +15627,19 @@
                     "properties": {
                       "address": {
                         "description": "Full venue address",
-                        "example": "905 Rte de Saran, Gidy, 45520, fr",
+                        "example": "1 Example Street, Example City",
                         "type": "string"
                       },
                       "coordinates": {
                         "description": "GPS coordinates",
                         "properties": {
                           "lat": {
-                            "example": 47.9758885359922,
+                            "example": 0.001,
                             "format": "double",
                             "type": "number"
                           },
                           "lng": {
-                            "example": 1.85451992531975,
+                            "example": 0.002,
                             "format": "double",
                             "type": "number"
                           }
@@ -15659,12 +15653,12 @@
                       },
                       "id": {
                         "description": "Unique venue identifier",
-                        "example": 35200,
+                        "example": 1001,
                         "type": "integer"
                       },
                       "lastUpdated": {
                         "description": "Last data update timestamp",
-                        "example": "2025-09-19T14:11:44.007Z",
+                        "example": "2026-01-12T08:00:00.000Z",
                         "format": "date-time",
                         "type": "string"
                       },
@@ -15672,19 +15666,19 @@
                         "description": "Parsed address components",
                         "properties": {
                           "city": {
-                            "example": "Gidy",
+                            "example": "Example City",
                             "type": "string"
                           },
                           "country": {
-                            "example": "France",
+                            "example": "Exampleland",
                             "type": "string"
                           },
                           "postalCode": {
-                            "example": "45520",
+                            "example": "00000",
                             "type": "string"
                           },
                           "street": {
-                            "example": "905 Rte de Saran",
+                            "example": "1 Example Street",
                             "type": "string"
                           }
                         },
@@ -15694,7 +15688,7 @@
                         "description": "Additional venue metadata",
                         "properties": {
                           "externalVenueId": {
-                            "example": 35200,
+                            "example": 1001,
                             "type": "integer"
                           },
                           "isActive": {
@@ -15715,7 +15709,7 @@
                             "type": "object"
                           },
                           "timezone": {
-                            "example": "Paris",
+                            "example": "UTC",
                             "type": "string"
                           }
                         },
@@ -15723,7 +15717,7 @@
                       },
                       "name": {
                         "description": "Venue name",
-                        "example": "Servier",
+                        "example": "Example Plant",
                         "type": "string"
                       },
                       "statistics": {
@@ -15743,12 +15737,12 @@
                           },
                           "pathNodes": {
                             "description": "Total navigation nodes",
-                            "example": 49,
+                            "example": 50,
                             "type": "integer"
                           },
                           "pathSegments": {
                             "description": "Total path segments",
-                            "example": 64,
+                            "example": 60,
                             "type": "integer"
                           },
                           "pois": {
@@ -15758,7 +15752,7 @@
                           },
                           "zones": {
                             "description": "Total number of zones",
-                            "example": 23,
+                            "example": 20,
                             "type": "integer"
                           }
                         },
@@ -15805,7 +15799,7 @@
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -15815,7 +15809,7 @@
           },
           {
             "description": "Venue ID",
-            "example": 35200,
+            "example": 1001,
             "in": "path",
             "name": "venueId",
             "required": true,
@@ -15831,36 +15825,36 @@
                 "schema": {
                   "properties": {
                     "address": {
-                      "example": "905 Rte de Saran, Gidy, 45520, fr",
+                      "example": "1 Example Street, Example City",
                       "type": "string"
                     },
                     "coordinates": {
                       "properties": {
                         "lat": {
-                          "example": 47.9758885359922,
+                          "example": 0.001,
                           "type": "number"
                         },
                         "lng": {
-                          "example": 1.85451992531975,
+                          "example": 0.002,
                           "type": "number"
                         }
                       },
                       "type": "object"
                     },
                     "id": {
-                      "example": 35200,
+                      "example": 1001,
                       "type": "integer"
                     },
                     "metadata": {
                       "properties": {
                         "applicationNamespace": {
-                          "example": "81c54954c5c1df4dfaceed5b99e7ad4ad66be270",
+                          "example": "0123456789abcdef0123456789abcdef01234567",
                           "type": "string"
                         },
                         "context": {
                           "properties": {
                             "description": {
-                              "example": "pharma factory in Gidy next to Orleans",
+                              "example": "example plant",
                               "type": "string"
                             },
                             "primaryActivities": {
@@ -15875,12 +15869,12 @@
                           "type": "object"
                         },
                         "createdAt": {
-                          "example": "2025-09-18T18:23:29.891Z",
+                          "example": "2026-01-05T08:00:00.000Z",
                           "format": "date-time",
                           "type": "string"
                         },
                         "externalVenueId": {
-                          "example": 35200,
+                          "example": 1001,
                           "type": "integer"
                         },
                         "isActive": {
@@ -15891,7 +15885,7 @@
                           "properties": {
                             "specificDays": {
                               "example": {
-                                "2022-12-25": "Closed"
+                                "2026-12-25": "Closed"
                               },
                               "type": "object"
                             },
@@ -15925,7 +15919,7 @@
                               "type": "array"
                             },
                             "lastDataSync": {
-                              "example": "2025-09-18T18:23:29.866Z",
+                              "example": "2026-01-15T09:00:00.000Z",
                               "format": "date-time",
                               "type": "string"
                             },
@@ -15934,26 +15928,26 @@
                               "type": "integer"
                             },
                             "totalPathNodes": {
-                              "example": 49,
+                              "example": 50,
                               "type": "integer"
                             },
                             "totalPathSegments": {
-                              "example": 64,
+                              "example": 60,
                               "type": "integer"
                             },
                             "totalZones": {
-                              "example": 23,
+                              "example": 20,
                               "type": "integer"
                             }
                           },
                           "type": "object"
                         },
                         "timezone": {
-                          "example": "Paris",
+                          "example": "UTC",
                           "type": "string"
                         },
                         "updatedAt": {
-                          "example": "2025-09-19T14:11:44.007Z",
+                          "example": "2026-01-12T08:00:00.000Z",
                           "format": "date-time",
                           "type": "string"
                         }
@@ -15961,7 +15955,7 @@
                       "type": "object"
                     },
                     "name": {
-                      "example": "Servier",
+                      "example": "Example Plant",
                       "type": "string"
                     },
                     "statistics": {
@@ -15978,11 +15972,11 @@
                           "type": "array"
                         },
                         "pathNodes": {
-                          "example": 49,
+                          "example": 50,
                           "type": "integer"
                         },
                         "pathSegments": {
-                          "example": 64,
+                          "example": 60,
                           "type": "integer"
                         },
                         "pois": {
@@ -15990,7 +15984,7 @@
                           "type": "integer"
                         },
                         "zones": {
-                          "example": 23,
+                          "example": 20,
                           "type": "integer"
                         }
                       },
@@ -16300,11 +16294,11 @@
     },
     "/venues/{namespace}/{venueId}/paths": {
       "get": {
-        "description": "Fetches navigation path network from the map editor backend.\nReturns GeoJSON FeatureCollection with path nodes and connections.\nIncludes multi-level support with cross-level connections (elevators, stairs).\nUsed for indoor navigation and pathfinding algorithms.\nFalls back to mock data if backend is unavailable.\n",
+        "description": "The network of paths of the venue, from the map editor.\nReturns GeoJSON FeatureCollection with path nodes and connections.\nIncludes multi-level support with cross-level connections (elevators, stairs).\nUsed for indoor navigation and pathfinding algorithms.\nAn empty list means that the venue has none. When the map editor does not answer, the answer is 503.\n",
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "test",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -16468,7 +16462,7 @@
             "description": "Venue not found"
           },
           "500": {
-            "description": "Server error or backend unavailable"
+            "description": "Server error"
           }
         },
         "security": [
@@ -16479,7 +16473,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get navigation paths for a venue from backend",
+        "summary": "Get navigation paths for a venue",
         "tags": [
           "Venues"
         ]
@@ -16487,11 +16481,11 @@
     },
     "/venues/{namespace}/{venueId}/pois": {
       "get": {
-        "description": "Fetches Points of Interest (POIs) from the map editor backend.\nReturns GeoJSON FeatureCollection with point geometries.\nSupports filtering by type and other properties.\nFalls back to mock data if backend is unavailable.\n",
+        "description": "The points of interest (POIs) of the venue, from the map editor.\nReturns GeoJSON FeatureCollection with point geometries.\nSupports filtering by type and other properties.\nAn empty list means that the venue has none. When the map editor does not answer, the answer is 503.\n",
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "test",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -16578,8 +16572,8 @@
                             "properties": {
                               "coordinates": {
                                 "example": [
-                                  1.8508735,
-                                  47.9769292
+                                  0.002,
+                                  0.001
                                 ],
                                 "type": "array"
                               },
@@ -16641,7 +16635,7 @@
             "description": "Venue not found"
           },
           "500": {
-            "description": "Server error or backend unavailable"
+            "description": "Server error"
           }
         },
         "security": [
@@ -16652,7 +16646,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get all POIs for a venue from backend",
+        "summary": "Get all POIs for a venue",
         "tags": [
           "Venues"
         ]
@@ -16660,11 +16654,11 @@
     },
     "/venues/{namespace}/{venueId}/zones": {
       "get": {
-        "description": "Fetches venue zones/areas from the map editor backend using HMAC authentication.\nReturns GeoJSON FeatureCollection with polygon geometries for each zone.\nFalls back to mock data if backend is unavailable.\n",
+        "description": "The zones of the venue, as they are drawn in the map editor.\nReturns GeoJSON FeatureCollection with polygon geometries for each zone.\nAn empty list means that the venue has none. When the map editor does not answer, the answer is 503.\n",
         "parameters": [
           {
             "description": "Application namespace",
-            "example": "test",
+            "example": "0123456789abcdef0123456789abcdef01234567",
             "in": "path",
             "name": "namespace",
             "required": true,
@@ -16795,7 +16789,7 @@
             "description": "Venue not found"
           },
           "500": {
-            "description": "Server error or backend unavailable"
+            "description": "Server error"
           }
         },
         "security": [
@@ -16806,7 +16800,7 @@
             "ApiKeyAuth": []
           }
         ],
-        "summary": "Get all zones for a venue from backend",
+        "summary": "Get all zones for a venue",
         "tags": [
           "Venues"
         ]
@@ -16865,7 +16859,7 @@
       "name": "Settings"
     },
     {
-      "description": "Venue, map, zone, and POI management endpoints. Production-ready with backend integration using HMAC authentication. Supports universal filtering on list endpoints. Includes cache management.",
+      "description": "Venue, map, zone, and POI management endpoints. Supports universal filtering on list endpoints.",
       "name": "Venues"
     },
     {
@@ -16893,7 +16887,7 @@
       "name": "Declared Location"
     },
     {
-      "description": "ESL Synchronizer runtime configuration management (PDI event tracking)",
+      "description": "Configuration of the event tracking of labels",
       "name": "ESL Synchronizer"
     },
     {
@@ -16901,15 +16895,15 @@
       "name": "Universal Filtering Documentation"
     },
     {
-      "description": "Notification Center & multi-channel forwarding (WP21). Per-user inbox, forwarding rules, channel connections, admin recipient mappings and tenant config. Gated by NOTIFICATIONS_ENABLED — paths return 404 when the feature is off. All reads/mutations are server-scoped to the authenticated caller and namespace.",
+      "description": "Notification center: the inbox of each user, forwarding rules, connections to channels, and for administrators who gets what. Everybody sees and changes only their own. Not on every server: without it these addresses answer 404.",
       "name": "Notifications"
     },
     {
-      "description": "Saved, regenerable RTLS reports (WP-122) — deterministic compiler sources with versioning, generation instances and session-auth views. Feature-flagged (AGENT_REPORTS_ENABLED, default off).",
+      "description": "Saved reports that can be run again on new data, with their versions and runs. Not on every server.",
       "name": "AI Agent Reports"
     },
     {
-      "description": "## Universal Filtering System\n\nThe RTLS API provides a powerful universal filtering system for querying data across multiple endpoints.\n\n### ENDPOINTS THAT SUPPORT UNIVERSAL FILTERING:\n\n#### Asset Endpoints:\n- `GET /assets/{namespace}` - Get all assets with filtering\n- `GET /assets` - Get all assets across namespaces\n- `GET /spatial/assets/{namespace}/nearest-to-point` - Find nearest assets to a point\n- `GET /spatial/assets/{namespace}/nearest-realtime` - Find nearest assets using realtime data\n\n#### Venue/Map/Zone/POI Endpoints:\n- `GET /venues/{namespace}` - List all venues\n- `GET /venues/{namespace}/{venueId}/maps` - Get maps for a venue\n- `GET /venues/{namespace}/{venueId}/zones` - Get zones for a venue\n- `GET /venues/{namespace}/{venueId}/pois` - Get POIs for a venue\n- `GET /venues/{namespace}/{venueId}/paths` - Get paths for a venue\n- `GET /venues/{namespace}/{venueId}/maps/{mapId}/zones` - Get zones for a specific map\n- `GET /venues/{namespace}/{venueId}/maps/{mapId}/pois` - Get POIs for a specific map\n\n#### Spatial Zone Operations:\n- `GET /spatial/zones/{namespace}/containing-point` - Find zones containing a point\n- `GET /spatial/zones/{namespace}/nearest-to-point` - Find nearest zones to a point\n- `GET /spatial/zones/{namespace}/within-radius` - Find zones within radius\n\n#### Spatial POI Operations:\n- `GET /spatial/pois/{namespace}/nearest-to-point` - Find nearest POIs to a point\n- `GET /spatial/pois/{namespace}/within-radius` - Find POIs within radius\n\n#### Other Endpoints:\n- `POST /spatial/zones/{namespace}/analyze-custom` - Analyze custom zones (returns array)\n- `POST /spatial/pois/{namespace}/analyze-custom` - Analyze custom POIs (returns array)\n\n### ENDPOINTS THAT DO NOT SUPPORT UNIVERSAL FILTERING:\n\nThe following endpoints return single objects or have specialized filtering:\n- `GET /settings/{namespace}` - Returns single settings object\n- `GET /venues/{namespace}/{venueId}` - Returns single venue\n- `GET /userinfo` - Returns single user object\n- `GET /health` - Returns status object\n- All Dashboard endpoints (use their own filtering)\n- All ETL endpoints (use their own filtering)\n- All Elasticsearch endpoints (use ES query DSL)\n- All BLE Communication endpoints\n\n### FILTER FORMAT:\n\n**Pattern**: `field:operator:value` or `field:operator=value`\n\n**All filter parameters are OPTIONAL** - endpoints work without any filters.\n\n### AVAILABLE OPERATORS:\n\n| Operator | Description | Example |\n|----------|-------------|---------|\n| `eq` | Equals (exact match) | `status:eq:active` |\n| `ne` | Not equals | `status:ne:inactive` |\n| `gt` | Greater than | `value:gt:100` |\n| `gte` | Greater than or equal | `value:gte:100` |\n| `lt` | Less than | `value:lt:500` |\n| `lte` | Less than or equal | `value:lte:500` |\n| `contains` | Contains substring (case-insensitive) | `name:contains:sensor` |\n| `starts` | Starts with (case-insensitive) | `name:starts:TAG` |\n| `ends` | Ends with (case-insensitive) | `name:ends:001` |\n| `regex` | Regular expression match | `id:regex:^[A-Z]{3}-[0-9]+` |\n| `in` | Value in list | `tags:in:critical,important` |\n| `nin` | Value not in list | `tags:nin:deprecated,legacy` |\n| `exists` | Field exists | `data.location:exists:true` |\n| `between` | Between two values | `created:between:1704067200000,1735689600000` |\n| `size` | Array/string length | `tags:size:3` |\n| `all` | Array contains all values | `tags:all:monitored,critical` |\n| `elem` | Array contains at least one | `tags:elem:important,urgent` |\n\n### NESTED FIELD ACCESS:\n\nUse dot notation to access nested fields:\n- `data.location:eq:warehouse`\n- `properties.zone.name:contains:Zone-A`\n- `metadata.department.id:in:101,102,103`\n\n### COMBINING MULTIPLE FILTERS:\n\nCombine multiple filters in a single query:\n```\nGET /assets/namespace1?status:eq:active&tags:elem:critical&data.zone:starts:Zone-A\n```\n\n### SORTING (OPTIONAL):\n\n**Format**: `sort=field:order` or `sort=field1:order,field2:order`\n\n**Order**: `asc` (ascending) or `desc` (descending)\n\nExamples:\n- `sort=name:asc` - Sort by name ascending\n- `sort=created:desc,name:asc` - Sort by created date desc, then name asc\n\n### PAGINATION (OPTIONAL):\n\n- `page` - Page number (starts at 1)\n- `limit` - Items per page (max 1000, default 50)\n\nExample: `?page=2&limit=20`\n\n### FIELD SELECTION (OPTIONAL):\n\nSelect specific fields to return:\n- `fields=id,name,status` - Return only these fields\n- `fields=id,name,data.location` - Include nested fields\n\n### COMPLETE EXAMPLES:\n\n1. **Simple filter**:\n   ```\n   GET /assets/namespace1?status:eq:active\n   ```\n\n2. **Multiple filters with sorting**:\n   ```\n   GET /assets/namespace1?status:eq:active&tags:elem:critical&sort=created:desc\n   ```\n\n3. **Pagination with field selection**:\n   ```\n   GET /venues/namespace1?page=2&limit=20&fields=id,name,location\n   ```\n\n4. **Complex query**:\n   ```\n   GET /assets/namespace1?status:eq:active&value:between:100,500&tags:all:critical,monitored&data.zone:regex:^Zone-[A-C]&sort=value:desc,name:asc&fields=id,name,value,tags&page=1&limit=25\n   ```\n\n5. **No filters (get all)**:\n   ```\n   GET /assets/namespace1\n   ```\n",
+      "description": "## Universal Filtering System\n\nThe RTLS API provides a powerful universal filtering system for querying data across multiple endpoints.\n\n### ENDPOINTS THAT SUPPORT UNIVERSAL FILTERING:\n\n#### Asset Endpoints:\n- `GET /assets/{namespace}` - Get all assets with filtering\n- `GET /spatial/assets/{namespace}/nearest-to-point` - Find nearest assets to a point\n- `GET /spatial/assets/{namespace}/nearest-realtime` - Find nearest assets using realtime data\n\n#### Venue/Map/Zone/POI Endpoints:\n- `GET /venues/{namespace}` - List all venues\n- `GET /venues/{namespace}/{venueId}/maps` - Get maps for a venue\n- `GET /venues/{namespace}/{venueId}/zones` - Get zones for a venue\n- `GET /venues/{namespace}/{venueId}/pois` - Get POIs for a venue\n- `GET /venues/{namespace}/{venueId}/paths` - Get paths for a venue\n- `GET /venues/{namespace}/{venueId}/maps/{mapId}/zones` - Get zones for a specific map\n- `GET /venues/{namespace}/{venueId}/maps/{mapId}/pois` - Get POIs for a specific map\n\n#### Spatial Zone Operations:\n- `GET /spatial/zones/{namespace}/containing-point` - Find zones containing a point\n- `GET /spatial/zones/{namespace}/nearest-to-point` - Find nearest zones to a point\n- `GET /spatial/zones/{namespace}/within-radius` - Find zones within radius\n\n#### Spatial POI Operations:\n- `GET /spatial/pois/{namespace}/nearest-to-point` - Find nearest POIs to a point\n- `GET /spatial/pois/{namespace}/within-radius` - Find POIs within radius\n\n#### Other Endpoints:\n- `POST /spatial/zones/{namespace}/analyze-custom` - Analyze custom zones (returns array)\n- `POST /spatial/pois/{namespace}/analyze-custom` - Analyze custom POIs (returns array)\n\n### ENDPOINTS THAT DO NOT SUPPORT UNIVERSAL FILTERING:\n\nThe following endpoints return single objects or have specialized filtering:\n- `GET /settings/{namespace}` - Returns single settings object\n- `GET /venues/{namespace}/{venueId}` - Returns single venue\n- `GET /userinfo` - Returns single user object\n- `GET /health` - Returns status object\n- All Dashboard endpoints (use their own filtering)\n- All ETL endpoints (use their own filtering)\n- All Elasticsearch endpoints (use ES query DSL)\n- All BLE Communication endpoints\n\n### FILTER FORMAT:\n\n**Pattern**: `field:operator:value` or `field:operator=value`\n\n**All filter parameters are OPTIONAL** - endpoints work without any filters.\n\n### AVAILABLE OPERATORS:\n\n| Operator | Description | Example |\n|----------|-------------|---------|\n| `eq` | Equals (exact match) | `status:eq:active` |\n| `ne` | Not equals | `status:ne:inactive` |\n| `gt` | Greater than | `value:gt:100` |\n| `gte` | Greater than or equal | `value:gte:100` |\n| `lt` | Less than | `value:lt:500` |\n| `lte` | Less than or equal | `value:lte:500` |\n| `contains` | Contains substring (case-insensitive) | `name:contains:sensor` |\n| `starts` | Starts with (case-insensitive) | `name:starts:TAG` |\n| `ends` | Ends with (case-insensitive) | `name:ends:001` |\n| `regex` | Regular expression match | `id:regex:^[A-Z]{3}-[0-9]+` |\n| `in` | Value in list | `tags:in:critical,important` |\n| `nin` | Value not in list | `tags:nin:deprecated,legacy` |\n| `exists` | Field exists | `data.location:exists:true` |\n| `between` | Between two values | `created:between:1704067200000,1735689600000` |\n| `size` | Array/string length | `tags:size:3` |\n| `all` | Array contains all values | `tags:all:monitored,critical` |\n| `elem` | Array contains at least one | `tags:elem:important,urgent` |\n\n### NESTED FIELD ACCESS:\n\nUse dot notation to access nested fields:\n- `data.location:eq:warehouse`\n- `properties.zone.name:contains:Zone-A`\n- `metadata.department.id:in:101,102,103`\n\n### COMBINING MULTIPLE FILTERS:\n\nCombine multiple filters in a single query:\n```\nGET /assets/namespace1?status:eq:active&tags:elem:critical&data.zone:starts:Zone-A\n```\n\n### SORTING (OPTIONAL):\n\n**Format**: `sort=field:order` or `sort=field1:order,field2:order`\n\n**Order**: `asc` (ascending) or `desc` (descending)\n\nExamples:\n- `sort=name:asc` - Sort by name ascending\n- `sort=created:desc,name:asc` - Sort by created date desc, then name asc\n\n### PAGINATION (OPTIONAL):\n\n- `page` - Page number (starts at 1)\n- `limit` - Items per page (max 1000, default 50)\n\nExample: `?page=2&limit=20`\n\n### FIELD SELECTION (OPTIONAL):\n\nSelect specific fields to return:\n- `fields=id,name,status` - Return only these fields\n- `fields=id,name,data.location` - Include nested fields\n\n### COMPLETE EXAMPLES:\n\n1. **Simple filter**:\n   ```\n   GET /assets/namespace1?status:eq:active\n   ```\n\n2. **Multiple filters with sorting**:\n   ```\n   GET /assets/namespace1?status:eq:active&tags:elem:critical&sort=created:desc\n   ```\n\n3. **Pagination with field selection**:\n   ```\n   GET /venues/namespace1?page=2&limit=20&fields=id,name,location\n   ```\n\n4. **Complex query**:\n   ```\n   GET /assets/namespace1?status:eq:active&value:between:100,500&tags:all:critical,monitored&data.zone:regex:^Zone-[A-C]&sort=value:desc,name:asc&fields=id,name,value,tags&page=1&limit=25\n   ```\n\n5. **No filters (get all)**:\n   ```\n   GET /assets/namespace1\n   ```\n",
       "name": "Universal Filtering"
     }
   ]

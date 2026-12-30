@@ -505,8 +505,8 @@ status 503: the position was not published
 ```typescript
 await client.positions.publish({
   user_udid: 'AA:BB:CC:DD:EE:FF',
-  lat: 48.8566,
-  lon: 2.3522,
+  lat: 0.001,
+  lon: 0.002,
   data: { source: 'gateway-7' },
 });
 ```

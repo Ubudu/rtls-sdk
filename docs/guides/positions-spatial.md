@@ -159,8 +159,8 @@ server accepted it (201, empty body).
 ```ts
 await client.positions.publish({
   user_udid: '025d4b000001',
-  lat: 48.8566,
-  lon: 2.3522,
+  lat: 0.001,
+  lon: 0.002,
   map_uuid: 'my-map-uuid',
   user_name: 'Forklift 12',
   data: { battery: 87 },
@@ -295,7 +295,7 @@ when one is set; pass `level: null` to search every level.
 ```ts
 const venueId = 1;
 const fc = await client.zones.list({ venueId });
-const here = { lat: 48.8566, lon: 2.3522 };
+const here = { lat: 0.001, lon: 0.002 };
 
 const analysis = await client.spatial.analyzeCustomZones({ ...here, customZones: fc.features });
 const inside = analysis.containing_zones.map((z) => z.properties.name);
@@ -320,7 +320,7 @@ for (const z of distances.zones.slice(0, 3)) {
 
 <!-- snippet: prelude=client -->
 ```ts
-const nearest = await client.spatial.nearestZones({ lat: 48.8566, lon: 2.3522, limit: 5, level: null });
+const nearest = await client.spatial.nearestZones({ lat: 0.001, lon: 0.002, limit: 5, level: null });
 console.log(nearest.total_zones, nearest.zones.map((z) => z.properties.name));
 ```
 
@@ -340,8 +340,8 @@ console.log(stats.total_pois, stats.levels);
 
 const venuePois = await client.venues.listPois({ venueId: 1 });
 const near = await client.spatial.analyzeCustomPois({
-  lat: 48.8566,
-  lon: 2.3522,
+  lat: 0.001,
+  lon: 0.002,
   customPois: venuePois.features, // Point Features are flattened to { ...properties, lat, lon }
   operation: 'nearest',
   limit: 3,
@@ -362,11 +362,11 @@ console.log(near.matching_pois, near.pois.map((p) => `${p.name}: ${p.distance_me
 <!-- snippet: prelude=client -->
 ```ts
 const res = await client.spatial.analyzeCustomPois({
-  lat: 48.8566,
-  lon: 2.3522,
+  lat: 0.001,
+  lon: 0.002,
   customPois: [
-    { name: 'gate', lat: 48.8567, lon: 2.3522 },
-    { name: 'dock', lat: 48.8576, lon: 2.3522 },
+    { name: 'gate', lat: 0.0015, lon: 0.002 },
+    { name: 'dock', lat: 0.0025, lon: 0.002 },
   ],
   operation: 'within-radius',
   radiusMeters: 50,
@@ -393,12 +393,12 @@ after `limit`, so fewer than `limit` fresh assets can come back while more exist
 
 <!-- snippet: prelude=client -->
 ```ts
-const around = await client.spatial.nearestAssetsRealtime({ lat: 48.8566, lon: 2.3522, limit: 5 });
+const around = await client.spatial.nearestAssetsRealtime({ lat: 0.001, lon: 0.002, limit: 5 });
 console.log(around.assets.map((a) => [a.user_udid, Math.round(a.distance_meters)]));
 
 const forklifts = await client.spatial.nearestAssets({
-  lat: 48.8566,
-  lon: 2.3522,
+  lat: 0.001,
+  lon: 0.002,
   limit: 20,
   maxAge: '15m',
   search: { field: 'user_name', pattern: '^Forklift' },

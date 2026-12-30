@@ -256,7 +256,7 @@ const byIds = await client.navigation.shortestPath({ start: 101, end: '205' });
 console.log(byIds.distance, byIds.estimatedTime, byIds.path.length);
 
 const byPoint = await client.navigation.shortestPath(
-  { start: { lat: 48.8566, lon: 2.3522 }, end: 205, walkingSpeed: 1.5 },
+  { start: { lat: 0.001, lon: 0.002 }, end: 205, walkingSpeed: 1.5 },
   { level: 0 }
 );
 const roundTrip = await client.navigation.shortestPath({ start: 101, end: 205, returnToStart: true });

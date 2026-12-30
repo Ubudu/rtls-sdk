@@ -255,8 +255,8 @@ Event `POSITIONS`, filter `POSITIONS`, no `action` key; numeric `lat`/`lon` and 
   "user_type": "forklift",
   "tags": ["fleet"],
   "data": { "department": "logistics" },
-  "lat": 48.8566,
-  "lon": 2.3522,
+  "lat": 0.001,
+  "lon": 0.002,
   "map_uuid": "11111111-2222-4333-8444-555555555555",
   "timestamp": "<ISO 8601 timestamp>",
   "zone": { "id": 0, "name": "OUTSIDE_ALL_ZONES", "tags": [], "color": null },
@@ -287,7 +287,7 @@ Event `ZONES_ENTRIES_EVENTS`, filter `ZONES_ENTRIES_EVENTS`, `action: 'notifyEve
   "user_udid": "025d4b000001",
   "zone": {
     "type": "Feature",
-    "geometry": { "type": "Polygon", "coordinates": [[[2.352, 48.8564], [2.3526, 48.8564], [2.3526, 48.8568], [2.352, 48.8564]]] },
+    "geometry": { "type": "Polygon", "coordinates": [[[0.0018, 0.0008], [0.0022, 0.0008], [0.0022, 0.0012], [0.0018, 0.0008]]] },
     "properties": { "id": 3, "name": "Loading-Dock", "level": 0, "tags": ["dock"] }
   },
   "timestamp": "<ISO 8601 timestamp>",
@@ -425,8 +425,8 @@ subscriber.on('reconnect_failed', ({ attempts }) => console.log(`gave up after $
 ```ts
 const result = await publisher.sendPosition({
   macAddress: '02:5D:4B:00:00:01',
-  latitude: 48.8566,
-  longitude: 2.3522,
+  latitude: 0.001,
+  longitude: 0.002,
   timestamp: new Date(),
   name: 'Forklift 1',
   extra: { level: 0 },
@@ -568,8 +568,8 @@ On the publisher socket, one frame per position:
 {
   "app_namespace": "<namespace>",
   "user_uuid": "025d4b000001",
-  "lat": 48.8566,
-  "lon": 2.3522,
+  "lat": 0.001,
+  "lon": 0.002,
   "map_uuid": "<map uuid>",
   "timestamp": "<ISO 8601 UTC timestamp>",
   "user_name": "Forklift 1",
